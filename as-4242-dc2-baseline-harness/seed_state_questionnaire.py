@@ -230,8 +230,7 @@ def seed(args: argparse.Namespace) -> dict:
         "key": args.key,
         "name": args.name,
         "dataSchemaId": args.data_schema_id,
-        "practiceArea": args.practice_area,
-        "jurisdiction": args.jurisdiction,
+        "jurisdiction": {"practiceArea": args.practice_area_id, **({"state": args.state} if args.state else {})},
         "status": args.status,
         "sections": sections,
     }
@@ -242,10 +241,14 @@ def apply(document: dict, mongo_uri: str, db_name: str) -> None:
     from bson import ObjectId
     from pymongo import MongoClient
 
-    payload = {**document, "dataSchemaId": ObjectId(document["dataSchemaId"])}
+    from datetime import datetime, timezone
+
+    now = datetime.now(timezone.utc)
+    jurisdiction = {**document["jurisdiction"], "practiceArea": ObjectId(document["jurisdiction"]["practiceArea"])}
+    payload = {**document, "dataSchemaId": ObjectId(document["dataSchemaId"]), "jurisdiction": jurisdiction, "updatedAt": now}
     with MongoClient(mongo_uri) as client:
         result = client[db_name]["questionnaires"].update_one(
-            {"key": document["key"]}, {"$set": payload}, upsert=True
+            {"key": document["key"]}, {"$set": payload, "$setOnInsert": {"createdAt": now}}, upsert=True
         )
     log.info(
         "upserted %s: matched=%d modified=%d upserted_id=%s",
@@ -268,8 +271,8 @@ def main() -> None:
     )
     parser.add_argument("--key", default="immigration-us-fed", help="questionnaire key (upsert identity)")
     parser.add_argument("--name", default="Immigration US-FED")
-    parser.add_argument("--practice-area", default="IMMIGRATION", choices=["IMMIGRATION", "FAMILY"])
-    parser.add_argument("--jurisdiction", default="US-FED", help="opaque string, not a state enum")
+    parser.add_argument("--practice-area-id", required=True, help="catalog content.practiceAreaId")
+    parser.add_argument("--state", help="leave out for a jurisdiction without a state, such as immigration")
     parser.add_argument("--status", default="DRAFT", choices=["DRAFT", "ACTIVE"])
     parser.add_argument("--out", type=Path, help="write the seeded document here")
     parser.add_argument("--apply", action="store_true", help="upsert into Mongo (default is dry-run)")
