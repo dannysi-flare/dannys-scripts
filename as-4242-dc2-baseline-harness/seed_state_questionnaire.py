@@ -245,7 +245,8 @@ def apply(document: dict, mongo_uri: str, db_name: str) -> None:
 
     now = datetime.now(timezone.utc)
     jurisdiction = {**document["jurisdiction"], "practiceArea": ObjectId(document["jurisdiction"]["practiceArea"])}
-    payload = {**document, "dataSchemaId": ObjectId(document["dataSchemaId"]), "jurisdiction": jurisdiction, "updatedAt": now}
+    # dataSchemaId stays a string: every questionnaire stores it so, and the API filters by the string.
+    payload = {**document, "jurisdiction": jurisdiction, "updatedAt": now}
     with MongoClient(mongo_uri) as client:
         result = client[db_name]["questionnaires"].update_one(
             {"key": document["key"]}, {"$set": payload, "$setOnInsert": {"createdAt": now}}, upsert=True
