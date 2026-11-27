@@ -64,8 +64,7 @@ def main() -> None:
     parser.add_argument(
         "--out",
         type=Path,
-        default=Path.home()
-        / "src/vinny/apps/data-requests-ms/src/data-requests-aggregator/baseline/fixture.json.gz",
+        default=Path.home() / "dc2/fixture.json.gz",
     )
     args = parser.parse_args()
     if not args.out.parent.is_dir():

@@ -11,8 +11,8 @@ from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-DEFAULT_BASE_URL = "https://api.artemis.flaretechnologies.com"
-ALLOWED_HOST_SUFFIXES = (".flaretechnologies.com", ".helloflare.com")
+DEFAULT_BASE_URL = "https://api.artemis.flaretec.io"
+ALLOWED_HOST_SUFFIXES = (".flaretec.io", ".flaretechnologies.com", ".helloflare.com")
 
 
 def _load_key() -> str:

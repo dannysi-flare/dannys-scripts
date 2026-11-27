@@ -12,7 +12,7 @@ environment) and writes a single gzipped fixture. Nothing is written back.
 
 ```bash
 ./record_fixture.py --out ~/dc2/fixture.json.gz            # staging, the immigration pilot forms
-./record_fixture.py --base-url https://blue-api.artemis.flaretechnologies.com --out ~/dc2/blue.json.gz
+./record_fixture.py --base-url https://blue-api.artemis.flaretec.io --out ~/dc2/blue.json.gz
 ```
 
 The fixture is deliberately **not committed to vinny** — it is ~1.5MB of real schema. Keep it
@@ -31,7 +31,7 @@ resolved schema per case (each form alone, then the union of all forms) plus the
 `flare_*` / type / required surface for the union. The sha catches any change at all; the field
 surface says which field changed.
 
-`apps/data-requests-ms/src/data-requests-aggregator/resolved-output.recorded.spec.ts` skips
+`apps/data-requests-ms/src/data-requests-aggregator/test/resolved-output.recorded.spec.ts` skips
 itself when `DC2_FIXTURE` is unset, so CI never needs this data. The always-on CI gate is
 `resolved-output.spec.ts`, which builds a miniature fixture in TypeScript and asserts the merge,
 precedence and ordering rules directly.
