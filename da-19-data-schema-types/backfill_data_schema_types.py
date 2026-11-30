@@ -13,8 +13,9 @@ Changes:
   - the old jurisdiction unique index (filter `type: JURISDICTION`) is dropped; the service
     creates the new one on boot.
 
-Run it BEFORE the deploy of the new code in each environment: the new enum refuses a save of
-a document that still has SCHEMA (the documents schema is saved when a document type changes).
+Run it BEFORE the deploy of the new code in each environment: the new DTO enum refuses a PUT
+that sends a legacy type back (the draft-driver-100x schema deploy script reads and PUTs the
+documents schema). Mongoose does not check the enum on `findByIdAndUpdate`.
 
 Dry run by default. `--apply` writes a backup JSONL of {_id, type} for every changed document
 first. `--revert <backup.jsonl>` puts the old types back and drops the new index.
