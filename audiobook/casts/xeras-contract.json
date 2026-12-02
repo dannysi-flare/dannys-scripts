@@ -1,0 +1,13 @@
+{
+  "narrator": {"engine": "chatterbox", "ref_kokoro": "am_michael", "ex": 0.6, "cfg": 0.45},
+  "narrator_kokoro": {"engine": "kokoro", "voice": "am_michael", "speed": 0.95},
+  "system": {"engine": "kokoro", "voice": "am_fenrir", "chime": true, "split_ms": 450,
+             "fx": "highpass=f=180,chorus=0.6:0.9:25:0.4:0.25:2,aecho=0.8:0.6:14|28:0.35|0.2,acompressor=threshold=0.1:ratio=4:attack=5:release=60,volume=1.4"},
+  "xera_shy": {"engine": "chatterbox", "ref": "voices/xera/xera_shy.wav", "ex": 0.75, "cfg": 0.4},
+  "xera_dom": {"engine": "chatterbox", "ref": "voices/xera/xera_dominant.wav", "ex": 0.5, "cfg": 0.3},
+  "ryn": {"engine": "chatterbox", "ref": "voices/ryn/ryn.wav", "ex": 0.6, "cfg": 0.3},
+  "kael": {"engine": "chatterbox", "ref_kokoro": "am_eric", "ex": 0.5, "cfg": 0.5},
+  "torin": {"engine": "chatterbox", "ref_kokoro": "am_adam", "ex": 0.6, "cfg": 0.5},
+  "elara": {"engine": "chatterbox", "ref_kokoro": "bf_alice", "ex": 0.5, "cfg": 0.5},
+  "loric": {"engine": "chatterbox", "ref_kokoro": "bm_lewis", "ex": 0.35, "cfg": 0.5}
+}

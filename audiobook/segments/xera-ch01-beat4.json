@@ -1,0 +1,56 @@
+[
+  {"v": "narrator", "t": "He brought her to the Lantern the next evening because he could not think what else to do with her.", "p": 600},
+  {"v": "narrator", "t": "She walked barefoot behind him, steam lifting off the wet cobbles where she stepped. She found every puddle on the way and stepped in it to hear the hiss.", "p": 330},
+  {"v": "narrator", "t": "She wore only the saffron silk, her black hair loose down her back. The hall went quiet from the edges in, the way a pond goes still.", "p": 330},
+  {"v": "narrator", "t": "A dog handler put his hand down on his dog's head without looking, and the dog lay flat.", "p": 600},
+  {"v": "narrator", "t": "Kael did not look back. The sigil on his wrist told him exactly where she stood, one step behind his left shoulder.", "p": 600},
+
+  {"v": "narrator", "t": "Ryn stood up so fast he kicked the bench over.", "ex": 0.65, "p": 200},
+  {"v": "ryn", "t": "Kael. What did you do?", "ex": 0.75, "cfg": 0.35, "p": 450},
+  {"v": "kael", "t": "I summoned a familiar.", "ex": 0.55, "p": 400},
+  {"v": "ryn", "t": "A familiar is a cat, Kael. Not that!", "ex": 0.78, "cfg": 0.3, "p": 550},
+  {"v": "narrator", "t": "Torin looked her up and down.", "p": 200},
+  {"v": "torin", "t": "What level?", "post": "Tell me, what level is she?", "ex": 0.6, "p": 400},
+  {"v": "kael", "t": "One.", "post": "Just level one.", "ex": 0.5, "p": 550},
+
+  {"v": "narrator", "t": "Ryn laughed so hard he had to sit down on the bench he had kicked over. Torin did not laugh.", "p": 300},
+  {"v": "narrator", "t": "He clapped Kael on the shoulder, gently, the way he did when a job paid less than it promised.", "p": 200},
+  {"v": "torin", "t": "Everyone starts somewhere,", "post": "Don't you worry about it, lad.", "ex": 0.55, "p": 140},
+  {"v": "narrator", "t": "he said.", "p": 600},
+
+  {"v": "narrator", "t": "Elara had gone still against Torin's side. Her fingers had found the silver sun at her collarbone.", "p": 300},
+  {"v": "narrator", "t": "She pressed it once, the way you press a bruise, then let it go and smiled at Xera warmly, because Elara smiled warmly at everyone.", "p": 200},
+  {"v": "elara", "t": "You're welcome at our table. Sit, please.", "ex": 0.6, "p": 600},
+
+  {"v": "narrator", "t": "Xera sat at Kael's feet. On the floor, folded on her heels against his boot, her bare shoulder against his knee.", "p": 300},
+  {"v": "narrator", "t": "Kael went red to the ears. Nobody said a word about it.", "p": 600},
+  {"v": "narrator", "t": "He began to draw his foot back to give her room. Two of her fingers came to rest on the toe of his boot.", "p": 300},
+  {"v": "narrator", "t": "He left it there.", "cfg": 0.3, "p": 650},
+
+  {"v": "narrator", "t": "Loric turned a page backward, which he never did.", "p": 200},
+  {"v": "loric", "t": "Since we're discussing things that shouldn't be in a guild hall,", "post": "I found this in the archive today.", "ex": 0.4, "p": 140},
+  {"v": "narrator", "t": "he said,", "p": 160},
+  {"v": "loric", "t": "I found this in the archive today.", "pre": "Since we're discussing things that shouldn't be in a guild hall,", "ex": 0.4, "p": 250},
+  {"v": "narrator", "t": "He read in his dry voice. The words lit in the air in front of Kael.", "p": 550},
+  {"v": "system", "t": "Guild archive: The Warden's Skin. Artifact. Held in the Vault of Quiet. A restraint of sealed black hide, once used upon mad archmages. The wearer cannot be harmed. The wearer cannot speak. Total suppression of all magic and all command.", "p": 600},
+  {"v": "narrator", "t": "Loric looked over his spectacles.", "p": 200},
+  {"v": "loric", "t": "Somebody wrote in the margin: a kindness, of a sort.", "ex": 0.4, "p": 600},
+
+  {"v": "torin", "t": "A suit you can't die in,", "post": "I'll wear it into Thornhollow!", "ex": 0.7, "p": 140},
+  {"v": "narrator", "t": "Torin said.", "p": 160},
+  {"v": "torin", "t": "I'll wear it into Thornhollow!", "pre": "A suit you can't die in,", "ex": 0.7, "p": 450},
+  {"v": "ryn", "t": "You couldn't lift your sword,", "post": "not even with both hands.", "ex": 0.75, "cfg": 0.35, "p": 140},
+  {"v": "narrator", "t": "said Ryn.", "p": 400},
+  {"v": "torin", "t": "Small price.", "post": "A very small price, friend.", "ex": 0.65, "p": 550},
+  {"v": "narrator", "t": "Elara threw a crust at him. Ryn laughed until he wheezed.", "ex": 0.65, "p": 600},
+
+  {"v": "narrator", "t": "Loric turned one more page.", "p": 200},
+  {"v": "loric", "t": "The same shelf has a note on her kind. Lust's servants change their bodies only a little. They burn only what they bed.", "ex": 0.4, "p": 650},
+  {"v": "narrator", "t": "Kael glanced down. At his feet, Xera did not laugh. Her eyes were on the book in Loric's hands.", "p": 300},
+  {"v": "narrator", "t": "The orange in her seams had banked down low and steady.", "cfg": 0.35, "p": 650},
+
+  {"v": "narrator", "t": "Ryn pushed the dice cup down the table.", "p": 200},
+  {"v": "ryn", "t": "You want to play? You look lucky.", "ex": 0.7, "cfg": 0.35, "p": 450},
+  {"v": "xera_shy", "t": "I'm not,", "post": "Not even a little bit.", "ex": 0.65, "p": 140},
+  {"v": "narrator", "t": "Xera said, and smiled up at him, sweet as a girl at a fair.", "cfg": 0.3, "p": 1500}
+]

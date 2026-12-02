@@ -51,15 +51,25 @@ def get_headers() -> dict:
 
 
 def get_express_service_type_ids() -> list[str]:
-    """Fetch all express service type IDs from catalog."""
+    """Fetch all express service type IDs from catalog, paginating through all results."""
     url = f"{BASE_URL}/catalog/services/list"
-    params = {"filter[isExpress]": "true"}
-    resp = session.get(url, headers=get_headers(), params=params)
-    resp.raise_for_status()
-    data = resp.json()
-    results = data.get("results", [])
-    ids = [st["serviceTypeId"] for st in results]
-    logger.info("Found %d express service types", len(ids))
+    ids = []
+    offset = 0
+    limit = 100
+
+    while True:
+        resp = session.get(url, headers=get_headers(), params={"offset": offset, "limit": limit})
+        resp.raise_for_status()
+        data = resp.json()
+        results = data.get("results", [])
+        if not results:
+            break
+        ids.extend(st["serviceTypeId"] for st in results if st.get("isExpress"))
+        offset += limit
+        if len(results) < limit:
+            break
+
+    logger.info("Found %d express service types (scanned %d total)", len(ids), offset)
     return ids
 
 
@@ -106,8 +116,8 @@ def build_attorney_data_points(attorney: dict) -> dict[str, str]:
         data_points["attorneyBarNumber"] = bar_details["barNumber"]
     if bar_details.get("licensingJurisdiction"):
         data_points["attorneyState"] = bar_details["licensingJurisdiction"]
-    if law_firm.get("phoneNumber"):
-        data_points["attorneyPhone"] = law_firm["phoneNumber"]
+    if law_firm.get("phoneNumber") or attorney.get("phone"):
+        data_points["attorneyPhone"] = law_firm.get("phoneNumber") or attorney.get("phone")
     if attorney.get("email"):
         data_points["attorneyEmail"] = attorney["email"]
     if address.get("street"):
@@ -118,13 +128,17 @@ def build_attorney_data_points(attorney: dict) -> dict[str, str]:
         data_points["attorneyCity"] = address["city"]
     if address.get("postalCode"):
         data_points["attorneyZip"] = address["postalCode"]
+    if attorney_data.get("uscisNumber"):
+        data_points["attorneyUscisNumber"] = attorney_data["uscisNumber"]
+    if attorney_data.get("licensingAuthority"):
+        data_points["attorneyLicensingAuthority"] = attorney_data["licensingAuthority"]
 
     return data_points
 
 
 def add_user_data_points(user_id: str, data_points: dict[str, str]) -> None:
     """Write attorney data points to a user via data-collection API."""
-    url = f"{BASE_URL}/data-collection-ms/data-points/{user_id}"
+    url = f"{BASE_URL}/data-collection/data-points/{user_id}"
     payload = {
         "dataSchemaId": DOCOLOCO_SCHEMA_ID,
         "data": [
@@ -224,8 +238,8 @@ def prefetch_attorneys(attorney_ids: set[str], concurrency: int) -> dict[str, di
                 missing = []
                 if not (attorney_data.get("barDetails") or {}).get("barNumber"):
                     missing.append("barNumber")
-                if not (attorney_data.get("lawFirm") or {}).get("phoneNumber"):
-                    missing.append("lawFirm.phoneNumber")
+                if not (attorney_data.get("lawFirm") or {}).get("phoneNumber") and not data.get("phone"):
+                    missing.append("phone")
                 if not ((attorney_data.get("lawFirm") or {}).get("address") or {}).get("street"):
                     missing.append("lawFirm.address")
                 if missing and aid not in warned:
@@ -310,6 +324,18 @@ def main():
         default=10,
         help="Number of concurrent requests (default: 10)",
     )
+    parser.add_argument(
+        "--attorney-ids",
+        type=str,
+        default="",
+        help="Comma-separated attorney IDs to filter by (only process cases for these attorneys)",
+    )
+    parser.add_argument(
+        "--service-type-ids",
+        type=str,
+        default="",
+        help="Comma-separated service type IDs to use instead of fetching express types",
+    )
     args = parser.parse_args()
 
     if not BASE_URL:
@@ -328,12 +354,25 @@ def main():
     if args.dry_run:
         logger.info("DRY RUN MODE - no data will be written")
 
-    # Step 1: Get express service type IDs
-    express_type_ids = get_express_service_type_ids()
+    # Step 1: Get service type IDs
+    if args.service_type_ids:
+        express_type_ids = args.service_type_ids.split(",")
+        logger.info("Using provided service type IDs: %s", express_type_ids)
+    else:
+        express_type_ids = get_express_service_type_ids()
 
     # Step 2: Fetch all open services in parallel
     logger.info("Fetching open services for all express types...")
     user_to_info = fetch_all_open_services(express_type_ids, args.concurrency)
+
+    # Filter by attorney IDs if specified
+    if args.attorney_ids:
+        filter_ids = set(args.attorney_ids.split(","))
+        user_to_info = {
+            uid: info for uid, info in user_to_info.items()
+            if info["attorneyId"] in filter_ids
+        }
+        logger.info("Filtered to %d users for attorney IDs: %s", len(user_to_info), filter_ids)
 
     # Apply limit
     users_to_process = list(user_to_info.items())

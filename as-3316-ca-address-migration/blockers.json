@@ -1,0 +1,790 @@
+[
+  {
+    "userId": "68cefc81ac5c3a0008311998",
+    "contextId": "68cefc81ac5c3a0008311998",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "initials": "H",
+        "address": "2813 Sudman Way Apt 205 Apopka, Fl 32703",
+        "residence": "Me",
+        "addyDate": "2025-06-03",
+        "history": true,
+        "oldAddy": "4101 NW 26th Street Apt 161 Lauderhill, Fl 33313",
+        "oldAddyDate": "2013-09-28",
+        "oldAddyWho": "Me and my spouse equally"
+      },
+      {
+        "address": "2813 Sudman way apt 205 Apopka, FL 32703",
+        "residence": "Me",
+        "addyDate": "2025-06-03",
+        "history": true,
+        "oldAddy": "4101 NW 26th Street apt 161 Lauderhill, FL 33313",
+        "oldAddyDate": "2013-09-28",
+        "oldAddyWho": "Me and my spouse equally"
+      },
+      {
+        "address": "2813 Sudman way apt 205 Apopka, FL 32703",
+        "residence": "Me",
+        "addyDate": "2025-06-03",
+        "history": true,
+        "oldAddy": "4101 NW 26th Street apt 161 Lauderhill, FL 33313",
+        "oldAddyDate": "2014-05-15",
+        "oldAddyWho": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 32703
+      }
+    ]
+  },
+  {
+    "userId": "69ebede267036d9ecb18bcd3",
+    "contextId": "69ebede267036d9ecb18bcd3",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "Moms",
+        "addyDate": "2024-12-10",
+        "oldAddy": "202 Coryell apt1 league city tx.77573",
+        "residenceUnmarried": "Opposing Party",
+        "oldAddyWhoUnmarried": "Me and Opposing Party"
+      },
+      {
+        "address": "202 Coryell apt1 league city tx.77573",
+        "addyDate": "2025-06-10",
+        "oldAddy": "311 1/2 s Illinois league city tx 77573",
+        "residenceUnmarried": "Me",
+        "oldAddyWhoUnmarried": "Opposing Party"
+      },
+      {
+        "address": "311 1/2 s Illinois league city tx 77573",
+        "addyDate": "2024-12-10",
+        "oldAddy": "202 Coryell apt1 league city tx.77573",
+        "residenceUnmarried": "Opposing Party",
+        "oldAddyWhoUnmarried": "Me and Opposing Party"
+      }
+    ],
+    "address_new": [
+      {
+        "addyDate": "5 years",
+        "childrenZip": 77573
+      }
+    ]
+  },
+  {
+    "userId": "69e9fe6aa13c070b62f85ef6",
+    "contextId": "69e9fe6aa13c070b62f85ef6",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "Christopher Allen",
+        "address": "5"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "ds",
+        "childrenAddressAptUnitEtc": "ssas",
+        "childrenAddressCity": "s",
+        "childrenState": "sss",
+        "childrenZip": 122222,
+        "childrenCountry": "ssss",
+        "addyDate": "William Rodriguez"
+      }
+    ]
+  },
+  {
+    "userId": "69e0a54d34759842a8b31d21",
+    "contextId": "69e0a54d34759842a8b31d21",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "7532 Barbi lane , La Palma ca 90623 ",
+        "residence": "Me",
+        "addyDate": "2022-09-01",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 90623,
+        "childrenAddressStreet": "90623- 4 yearss"
+      }
+    ]
+  },
+  {
+    "userId": "69ef8ba08328f7c7d19a59ad",
+    "contextId": "69ef8ba08328f7c7d19a59ad",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "DQ",
+        "address": "1165 Ottillia St SE "
+      },
+      {
+        "initials": "DQ",
+        "address": "1165 Ottillia St SE "
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "1165 Ottillia Street Southeast",
+        "childrenAddressCity": "Grand Rapids",
+        "childrenState": "MI",
+        "childrenZip": 49507,
+        "childrenCountry": "United States",
+        "addyDate": "07/20/19-current"
+      }
+    ]
+  },
+  {
+    "userId": "69eb2a5936b2ae733c906049",
+    "contextId": "69eb2a5936b2ae733c906049",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "3714 Avocet Dr",
+        "residence": "My spouse",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 95341
+      }
+    ]
+  },
+  {
+    "userId": "697c4606e6af270a382de6bc",
+    "contextId": "697c4606e6af270a382de6bc",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "residenceUnmarried": "Opposing Party"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 19124
+      }
+    ]
+  },
+  {
+    "userId": "6a062c8cf32d044c72da1974",
+    "contextId": "6a062c8cf32d044c72da1974",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "DJF",
+        "address": "10084 S. 75 Rd., Rapid River, Michigan 49878"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "1281 County Road 2630",
+        "childrenAddressCity": "Salem",
+        "childrenState": "MO",
+        "childrenZip": 65560,
+        "childrenCountry": "United States",
+        "addyDate": "03/2025-06/08/2025"
+      },
+      {
+        "childrenAddressStreet": "130 Witcher Hollow Rd.",
+        "childrenAddressAptUnitEtc": "Apt 6",
+        "childrenAddressCity": "Red Boiling Springs",
+        "childrenState": "TN",
+        "childrenZip": 37150,
+        "childrenCountry": "United States",
+        "addyDate": "06/08/2025-12/29/2025"
+      }
+    ]
+  },
+  {
+    "userId": "688a3b4ce41c710008a6003a",
+    "contextId": "688a3b4ce41c710008a6003a",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "7180 Veranda Ln",
+        "residence": "Me and my spouse equally",
+        "addyDate": "2025-07-18",
+        "history": true
+      },
+      {
+        "address": "7180 Veranda Ln",
+        "residence": "Me and my spouse equally",
+        "addyDate": "2025-07-18",
+        "history": true
+      },
+      {
+        "address": "7180 Veranda Ln",
+        "residence": "Me and my spouse equally",
+        "addyDate": "2025-09-24",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "addyDate": "less than a month",
+        "adultName": "Amy Escano",
+        "childrenState": "California"
+      }
+    ]
+  },
+  {
+    "userId": "67e718684c12f40008f7f7b9",
+    "contextId": "67e718684c12f40008f7f7b9",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "314 Davis Road",
+        "history": false,
+        "residenceUnmarried": "Me"
+      },
+      {
+        "address": "314 Davis Road",
+        "history": false,
+        "residenceUnmarried": "Me"
+      }
+    ],
+    "address_new": [
+      {
+        "adultName": "Elizabeth Favorite"
+      }
+    ]
+  },
+  {
+    "userId": "69dd4dd8f29d067438a23254",
+    "contextId": "69dd4dd8f29d067438a23254",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "5815 Vinemont Ln",
+        "addyDate": "2024-02-02",
+        "residenceUnmarried": "Opposing Party",
+        "oldAddyWhoUnmarried": "Me and Opposing Party"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 77065
+      }
+    ]
+  },
+  {
+    "userId": "67851bb4fcf7d7000882bda7",
+    "contextId": "67851bb4fcf7d7000882bda7",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "744 W Cochise Ln Gilbert, AZ 85233",
+        "residence": "My spouse",
+        "addyDate": "2025-08-01",
+        "history": true,
+        "oldAddy": "760 N Laguna Dr Gilbert, AZ 85233",
+        "oldAddyDate": "2014-08-07",
+        "oldAddyWho": "Me and my spouse equally"
+      },
+      {
+        "address": "744 W Cochise Ln Gilbert, AZ 85233",
+        "residence": "My spouse",
+        "addyDate": "2025-08-01",
+        "history": true,
+        "oldAddy": "760 N Laguna Dr Gilbert, AZ 85233",
+        "oldAddyDate": "2018-08-22",
+        "oldAddyWho": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "760 N Laguna Dr",
+        "childrenAddressCity": "Gilbert",
+        "childrenState": "AZ",
+        "childrenZip": 85233,
+        "childrenAddressCounty": "760 N Laguna Dr",
+        "childrenCountry": "United States",
+        "addyDate": "760 N Laguna Dr",
+        "adultName": "David Blake ",
+        "residenceOther": "Dad"
+      }
+    ]
+  },
+  {
+    "userId": "69f24bd0fc634bc617ae1b6d",
+    "contextId": "69f24bd0fc634bc617ae1b6d",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "AT",
+        "address": "970 Pinecrest "
+      },
+      {
+        "initials": "FT",
+        "address": "970 Pinecrest Ave"
+      },
+      {
+        "initials": "CT",
+        "address": "970 Pinecrest Ave "
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "970 Pinecrest Ave SE",
+        "childrenAddressCity": "Grand Rapids",
+        "childrenState": "MI",
+        "childrenZip": 49506,
+        "childrenCountry": "United States"
+      }
+    ]
+  },
+  {
+    "userId": "690fd50ff18e0a83f100f96b",
+    "contextId": "690fd50ff18e0a83f100f96b",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "8221 Fox hunt lane",
+        "residence": "Me and my spouse equally",
+        "history": false
+      },
+      {
+        "address": "8221 Fox hunt lane Frederick ",
+        "residence": "Me and my spouse equally",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "adultName": "Srancine  Elliot",
+        "childrenZip": 21702
+      }
+    ]
+  },
+  {
+    "userId": "695542087f64c3a6023a56d0",
+    "contextId": "695542087f64c3a6023a56d0",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "NF",
+        "address": "Both parents",
+        "residence": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "7615 SW 58th lane",
+        "childrenAddressAptUnitEtc": "Apt 304",
+        "childrenAddressCity": "Gainesville",
+        "childrenState": "Fl",
+        "childrenZip": 32608,
+        "childrenAddressCounty": "Alachua",
+        "childrenCountry": "United states",
+        "addyDate": "06/2024-01/2025",
+        "adultName": "Aidan Fulwider, Hailey Fulwider",
+        "residenceOther": "Parents"
+      },
+      {
+        "childrenAddressStreet": "1636 NW 34th ave",
+        "childrenAddressCity": "Gainesville",
+        "childrenState": "F",
+        "childrenZip": 32605,
+        "childrenAddressCounty": "Alachua",
+        "childrenCountry": "United states",
+        "addyDate": "01/2025-12-2025",
+        "adultName": "Aidan Fulwider, Hailey Fulwider",
+        "residenceOther": "Parents"
+      },
+      {
+        "childrenAddressStreet": "4114 Sw 15th place",
+        "childrenAddressCity": "Gainesville",
+        "childrenState": "Fl",
+        "childrenZip": 32607,
+        "childrenAddressCounty": "Alachua",
+        "childrenCountry": "United states",
+        "addyDate": "12/2025-",
+        "adultName": "Hailey Fulwider",
+        "residenceOther": "Mother"
+      },
+      {
+        "childrenAddressStreet": "4747 SW 57th Dr",
+        "childrenAddressCity": "Gainesvile",
+        "childrenState": "Fl",
+        "childrenZip": 32608,
+        "childrenAddressCounty": "Alachua",
+        "childrenCountry": "United states",
+        "addyDate": "12/2025",
+        "adultName": "Aidan Fulwider",
+        "residenceOther": "Father"
+      }
+    ]
+  },
+  {
+    "userId": "69ee5e26759847ca34b7c007",
+    "contextId": "69ee5e26759847ca34b7c007",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "addyDate": "2025-06-20",
+        "oldAddy": "17082 Friml Ln\nHuntington Beach CA 92649",
+        "residenceUnmarried": "Opposing Party",
+        "oldAddyWhoUnmarried": "Opposing Party"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 77358
+      }
+    ]
+  },
+  {
+    "userId": "6a04e1842cfedd59444d6d12",
+    "contextId": "6a04e1842cfedd59444d6d12",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "RC and JC",
+        "address": "1666 Maple Ln\nBenton Harbor, MI 49022"
+      },
+      {
+        "address": "1666 Maple Ln\nBenton Harbor, MI 49022"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "1666 Maple Ln",
+        "childrenAddressCity": "Benton Harbor",
+        "childrenState": "Michigan ",
+        "childrenZip": 49022,
+        "addyDate": "08/2021-present"
+      }
+    ]
+  },
+  {
+    "userId": "69bc1261af676b2c059e2d6f",
+    "contextId": "69bc1261af676b2c059e2d6f",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "California",
+        "residence": "Me",
+        "addyDate": "2025-08-20",
+        "history": true,
+        "oldAddy": "Japan ",
+        "oldAddyDate": "2023-08-12",
+        "oldAddyWho": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 30013
+      }
+    ]
+  },
+  {
+    "userId": "67851dc0ec4d7200083295d4",
+    "contextId": "67851dc0ec4d7200083295d4",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "CH",
+        "address": "Same"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "20470 Kenmore Ave",
+        "childrenAddressCity": "Harper Woods",
+        "childrenState": "MI",
+        "childrenZip": 48225,
+        "childrenCountry": "United States",
+        "addyDate": "02/2011-current"
+      }
+    ]
+  },
+  {
+    "userId": "694b46bdf316739dfee3d915",
+    "contextId": "694b46bdf316739dfee3d915",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "BS",
+        "residence": "Me and my spouse equally"
+      },
+      {
+        "initials": "KS",
+        "residence": "Me and my spouse equally"
+      },
+      {
+        "initials": "ES"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "2395 Biscotto circle",
+        "childrenAddressCity": "Davenport",
+        "childrenState": "Fl",
+        "childrenZip": 33897,
+        "childrenAddressCounty": "Osceola",
+        "childrenCountry": "Usa",
+        "addyDate": "02/2025-02/2026",
+        "adultName": "Dallin, Danielle",
+        "residenceOther": "Parents"
+      }
+    ]
+  },
+  {
+    "userId": "68c4ec12cd09b900079b0c69",
+    "contextId": "68c4ec12cd09b900079b0c69",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "40760 Rainwater Court Fremont CA 94539",
+        "residence": "My spouse",
+        "addyDate": "2025-09-12",
+        "history": false
+      },
+      {
+        "address": "40760 Rainwater Court Fremont CA 94539",
+        "residence": "My spouse",
+        "addyDate": "2025-09-12",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "childrenZip": 94536
+      }
+    ]
+  },
+  {
+    "userId": "67e9396b97ef4e000855509d",
+    "contextId": "67e9396b97ef4e000855509d",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "MM",
+        "address": "Current",
+        "residence": "Me and my spouse equally"
+      },
+      {
+        "initials": "MM",
+        "address": "Current",
+        "residence": "Me and my spouse equally"
+      },
+      {
+        "initials": "MM",
+        "residence": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "5349 Coral Vine Ln",
+        "childrenAddressCity": "Kissimmee",
+        "childrenState": "FL",
+        "childrenZip": 34758,
+        "childrenAddressCounty": "5349, Coral Vine Ln",
+        "childrenCountry": "United States",
+        "adultName": "Both"
+      }
+    ]
+  },
+  {
+    "userId": "6935bf1333c9593b1c13e677",
+    "contextId": "6935bf1333c9593b1c13e677",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "initials": "RW",
+        "address": "3700 Curry Ford Orlando Florida 32806",
+        "residence": "Me",
+        "addyDate": "2025-12-15",
+        "history": true,
+        "oldAddy": "2703 Calloway drive Orlando Florida 32810",
+        "oldAddyDate": "2020-08-12",
+        "oldAddyWho": "Me and my spouse equally"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "3700 Curry Ford ",
+        "childrenAddressCity": "Orlando ",
+        "childrenState": "Florida ",
+        "childrenZip": 32806,
+        "childrenAddressCounty": "Orange ",
+        "childrenCountry": "United States ",
+        "addyDate": "12/2025- 1/2026",
+        "adultName": "Candice Williams ",
+        "residenceOther": "Mother"
+      }
+    ]
+  },
+  {
+    "userId": "69d4430b5ab40e5f33211073",
+    "contextId": "69d4430b5ab40e5f33211073",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "809 Massera Way\nModesto, CA 95356",
+        "residence": "Me and my spouse equally",
+        "addyDate": "2011-02-22",
+        "history": false
+      }
+    ],
+    "address_new": [
+      {
+        "adultName": "David Moser",
+        "childrenZip": 95356,
+        "childrenState": "CA",
+        "residenceOther": "Purchased before marriage",
+        "childrenCountry": "USA",
+        "childrenAddressCity": "Modesto",
+        "childrenAddressStreet": "809 Massera Way"
+      }
+    ]
+  },
+  {
+    "userId": "69e72fe9713560d13e7f2a28",
+    "contextId": "69e72fe9713560d13e7f2a28",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "Christopher Allen",
+        "address": "5"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "ds",
+        "childrenAddressAptUnitEtc": "ssas",
+        "childrenAddressCity": "s",
+        "childrenState": "sss",
+        "childrenZip": 122222,
+        "childrenCountry": "ssss",
+        "addyDate": "William Rodriguez"
+      }
+    ]
+  },
+  {
+    "userId": "69f155c57e50d3ec67bed144",
+    "contextId": "69f155c57e50d3ec67bed144",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "RJW",
+        "address": "303 North Front Street Dowagiac Michigan 49047"
+      },
+      {
+        "initials": "TRW",
+        "address": "303 North Front St Dowagiac Michigan 49047"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "303 North Front St.",
+        "childrenAddressCity": "Dowagiac",
+        "childrenState": "MI",
+        "childrenZip": 49047,
+        "addyDate": "01/2018-current "
+      }
+    ]
+  },
+  {
+    "userId": "6a1bcd7d2936638945d717dd",
+    "contextId": "6a1bcd7d2936638945d717dd",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "RK",
+        "address": "1902 Riverbend Dr., Fowlerville, MI 48836"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "1902 River Bend Dr.,",
+        "childrenAddressCity": "Fowlerville",
+        "childrenState": "MI",
+        "childrenZip": 48836,
+        "childrenCountry": "United States",
+        "addyDate": "1902 River Bend Dr"
+      }
+    ]
+  },
+  {
+    "userId": "6a007a55f188cb12a6dfb0cb",
+    "contextId": "6a007a55f188cb12a6dfb0cb",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "EH",
+        "address": "21634 South Nunneley Clinton Township 48035"
+      },
+      {
+        "initials": "EH",
+        "address": "21634 south Nunneley Clinton township mi 48035"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "8224 Indiana St",
+        "childrenAddressCity": "Detroit",
+        "childrenState": "MI",
+        "childrenZip": 48204,
+        "childrenCountry": "United States",
+        "addyDate": "09/2018-05/2026"
+      }
+    ]
+  },
+  {
+    "userId": "6a033e40ea388087763267bf",
+    "contextId": "6a033e40ea388087763267bf",
+    "classification": "current_residence_only",
+    "children_old": [
+      {
+        "initials": "LDD",
+        "address": "19510 Glenn St.\nRoseville, MI 48066"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "19510 Glenn St.",
+        "childrenAddressCity": "Roseville ",
+        "childrenState": "Michigan ",
+        "childrenZip": 48066,
+        "childrenCountry": "Macomb"
+      }
+    ]
+  },
+  {
+    "userId": "6998cc96b868446d62716078",
+    "contextId": "6998cc96b868446d62716078",
+    "classification": "REAL_CONFLICT_history",
+    "children_old": [
+      {
+        "address": "December 2021",
+        "history": false,
+        "residenceUnmarried": "Me"
+      },
+      {
+        "history": false,
+        "residenceUnmarried": "Me"
+      }
+    ],
+    "address_new": [
+      {
+        "childrenAddressStreet": "6001 Trammel Rd",
+        "childrenAddressAptUnitEtc": "Apt 53",
+        "childrenAddressCity": "Morrow",
+        "childrenState": "GA",
+        "childrenZip": 30260,
+        "childrenAddressCounty": "Clayton",
+        "childrenCountry": "United States",
+        "addyDate": "07/2022- current",
+        "adultName": "Jamie Ferguson",
+        "residenceOther": "Mother"
+      }
+    ]
+  }
+]

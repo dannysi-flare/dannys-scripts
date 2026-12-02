@@ -1,0 +1,318 @@
+{
+ "tag": "AP1",
+ "scopes": {
+  "TXAP1-S-03-01-01-0X": {
+   "code": "TXAP1-S-03-01-01-0X",
+   "name": "Marble Divorce Petition [TX AP1]",
+   "stage": "Marble Divorce Petition",
+   "clientFacingName": "Marble Divorce Petition",
+   "clientDescription": "Your divorce petition is the foundation of your case. It sets the tone for how custody, assets, and support will be handled. Think of it as the launchpad for your divorce journey. We\u2019ll help you define your goals, gather the necessary documents, draft your petition, and file it with the court to start the legal process. ",
+   "properties": [
+    "SCOPE",
+    "EXPRESS"
+   ],
+   "milestones": [
+    {
+     "serviceMilestoneId": "6630a70cf1ff8d0008199707",
+     "portion": 90,
+     "isProofRequired": true,
+     "isOptional": false,
+     "clientFacing": {
+      "displayName": "Completing your paperwork",
+      "description": "Your attorney is drafting your petition for dissolution of marriage; A legal document stating terms and conditions of your divorce. They\u2019ll send it to you for review and signature.",
+      "sla": "2-4 days",
+      "faqs": [
+       {
+        "question": "Where can I find the email with my petition?",
+        "answer": "You should get an email from Dropbox Sign where you can review and digitally sign the petition. Search your spam folder, or ask your attorney to resend it if you still can\u2019t find it."
+       },
+       {
+        "question": "What if I have questions or want to make changes to the petition before signing?",
+        "answer": "While your attorney makes sure to capture everything you've talked about, it\u2019s completely normal to catch something you\u2019d like to change. This is exactly why they send it to you for your careful review. We recommend collecting any questions or changes into one message, then sharing it through the \"I have an update\" option on your Marbles tab. You can also send questions or changes to your attorney through your Marble Assistant."
+       }
+      ]
+     },
+     "steps": [
+      {
+       "name": "Drafting petition",
+       "completionPercent": 50,
+       "caseUpdateTemplateIds": [
+        "692d85ba390d0582cdc70726"
+       ],
+       "clientFacing": {
+        "displayName": "Drafting your petition",
+        "description": "With your details confirmed, your attorney will begin drafting your petition and any required forms. These documents outline your requests and ensure everything meets court requirements while aligning with your goals. Once complete, your attorney will guide you through the next steps.",
+        "sla": null,
+        "displayAsClientStage": false,
+        "hidden": null
+       }
+      },
+      {
+       "name": "Pending signature",
+       "completionPercent": 100,
+       "caseUpdateTemplateIds": [
+        "692d85ba390d0582cdc70727"
+       ],
+       "clientFacing": {
+        "displayName": "Signing the petition",
+        "description": "Once your petition is drafted, your attorney will send it to you for review and signature. Take this time to carefully go through the document and confirm everything is correct. Once signed, your attorney will file the petition with the court to officially begin your case.",
+        "sla": null,
+        "displayAsClientStage": false,
+        "hidden": null
+       }
+      }
+     ]
+    },
+    {
+     "serviceMilestoneId": "69668dbe279c583aa7272397",
+     "portion": 5,
+     "isProofRequired": true,
+     "isOptional": true,
+     "clientFacing": {
+      "displayName": null,
+      "description": null,
+      "sla": "up to 2 weeks",
+      "faqs": []
+     },
+     "steps": [
+      {
+       "name": "Filing petition",
+       "completionPercent": 25,
+       "caseUpdateTemplateIds": [
+        "696e052ba5c95d60906a3ce0"
+       ],
+       "clientFacing": {
+        "displayName": "Filing (if signing waiver)",
+        "description": "Your attorney will file your signed petition with the court.",
+        "sla": "Up to 3 days",
+        "displayAsClientStage": true,
+        "hidden": false,
+        "faqs": [
+         {
+          "question": "When will my petition be filed? What happens next?",
+          "answer": "The court clerk will process your filing and assign a case number. This usually takes 1-3 business days from the date of filing."
+         },
+         {
+          "question": "Are there additional filing fees? Where and when do I pay them?",
+          "answer": "The Marble service fee covers the attorney work to prepare and file your petition. There are separate court-required fees that you'll need to pay directly to the court. You'll receive an email and text message from Marble with a secure payment link when these fees are due. These costs were outlined in your Marble Agreement as potential additional expenses."
+         },
+         {
+          "question": "How will I know my petition has been filed?",
+          "answer": "You'll see a marble update in the system as soon as your attorney files your petition. You'll also receive the court's filing confirmation showing your case has been assigned a number and officially entered into the court system."
+         }
+        ]
+       }
+      },
+      {
+       "name": "Pending opposing party waiver",
+       "completionPercent": 75,
+       "caseUpdateTemplateIds": [
+        "696e05baa5c95d60906a3d51",
+        "696e0602a5c95d60906a3d53"
+       ],
+       "clientFacing": {
+        "displayName": "Requesting waiver",
+        "description": "The opposing party needs to sign a waiver of service confirming they agree to the divorce, which your attorney will file with court.",
+        "sla": "Up to 3 weeks",
+        "displayAsClientStage": true,
+        "hidden": false,
+        "faqs": [
+         {
+          "question": "What is a waiver of service?",
+          "answer": "A waiver of service is a document your spouse signs to acknowledge your petition for divorce without needing to be formally served."
+         },
+         {
+          "question": "How will my spouse sign the waiver?",
+          "answer": "Your attorney can send you the waiver to share with your spouse, or they can send it directly to your spouse for signature through a digital notary service. "
+         },
+         {
+          "question": "What should I do after my spouse signs the waiver?",
+          "answer": "If you shared the waiver with your spouse, please upload the signed waiver to the documents tab so your attorney can file it."
+         },
+         {
+          "question": "Does the waiver have to be notarized? Where can my spouse get it notarized? ",
+          "answer": "Yes, the waiver must be notarized to be valid. Your spouse can get it notarized at their bank (usually free for account holders), UPS Store, local notary offices, or through a mobile notary services (fees vary). Talk to your legal team about the option of setting up a signature via an online notary."
+         },
+         {
+          "question": "What if my spouse doesn't sign the waiver? ",
+          "answer": "If they don't sign, notify your attorney immediately so we can proceed with formal service through a process server. Verbal agreements don't count. We need the signed, notarized waiver filed with the court to move forward."
+         }
+        ]
+       }
+      },
+      {
+       "name": "Filing waiver",
+       "completionPercent": 100,
+       "caseUpdateTemplateIds": [
+        "696e0677a5c95d60906a3d55",
+        "69f8c09e6a6e9bcaa8f2fe86"
+       ],
+       "clientFacing": null
+      }
+     ]
+    },
+    {
+     "serviceMilestoneId": "69668e12279c583aa7272ba0",
+     "portion": 5,
+     "isProofRequired": true,
+     "isOptional": true,
+     "clientFacing": {
+      "displayName": null,
+      "description": null,
+      "sla": "up to 3 weeks",
+      "faqs": []
+     },
+     "steps": [
+      {
+       "name": "Filing petition and/or citation request",
+       "completionPercent": 25,
+       "caseUpdateTemplateIds": [
+        "696e390a5fc729034c61b129",
+        "696e159352d298e5513431b0"
+       ],
+       "clientFacing": {
+        "displayName": "Filing (if serving)",
+        "description": "Your attorney will file your signed petition with the court. It typically takes up to 30 days to receive a citation and conformed copy.",
+        "sla": "Up to 3 weeks",
+        "displayAsClientStage": true,
+        "hidden": false,
+        "faqs": [
+         {
+          "question": "What\u2019s a court citation and how long does it take to get one?",
+          "answer": "The citation is the official legal document that\u2019s provided to your spouse upon serving them to legally notify them that you've filed for divorce. Courts often take up to 30 days from filing to issue the conformed copy and citation, and no action is needed from you during this time. "
+         },
+         {
+          "question": "Will I be getting the citation or my attorney?",
+          "answer": "The court may send the citation to your attorney or directly to you. If you receive it, make sure to upload it to the documents tab so your attorney gets it."
+         },
+         {
+          "question": "What should I do if I receive the citation and conformed copy from the court?",
+          "answer": "If you receive it, make sure to upload it to the documents tab so your attorney gets it to avoid any delays."
+         }
+        ]
+       }
+      },
+      {
+       "name": "Waiting for citation",
+       "completionPercent": 50,
+       "caseUpdateTemplateIds": [],
+       "clientFacing": null
+      },
+      {
+       "name": "Serving opposing party",
+       "completionPercent": 75,
+       "caseUpdateTemplateIds": [
+        "696e263b32d71e158d0ce917"
+       ],
+       "clientFacing": {
+        "displayName": "Serving opposing party",
+        "description": "Your attorney will manage serving your spouse to legally notify them that you've filed for divorce. They'll have 20 days to respond.",
+        "sla": "1-2 weeks",
+        "displayAsClientStage": true,
+        "hidden": false,
+        "faqs": [
+         {
+          "question": "What does serving mean?",
+          "answer": "Serving is the formal way the court makes sure your spouse is notified about your petition for divorce. A process server delivers the documents to your spouse. You'll receive case update marbles about each attempt made to serve them."
+         },
+         {
+          "question": "How long does serving take, and what happens if my spouse doesn't respond? ",
+          "answer": "Serving your spouse typically takes 1-2 weeks. Once served, your spouse has 20 days plus the following Monday to respond. if they don't respond by that deadline, you may proceed with a default judgment in your favor."
+         },
+         {
+          "question": "What are the additional fees associated with serving? When and how do I pay them?",
+          "answer": "The Marble service fee covers the attorney work to prepare and file your petition. There are separate fees that you need to pay directly to the service provider in order for the process server to deliver divorce papers to your spouse. You'll receive an email and text message from Marble with a secure payment link when these fees are due. These costs were outlined in your Marble Agreement as potential additional expenses."
+         },
+         {
+          "question": "Can I just hand my spouse the divorce papers myself to save money? ",
+          "answer": "No, state law prohibits you from serving your own divorce papers. Service must be done by someone over 18 who isn't a party to the case. "
+         },
+         {
+          "question": "What if my spouse refuses to be served or hides from the process server? ",
+          "answer": "If your spouse avoids service, the process server will make multiple attempts at different locations (home, work, etc.). If that fails, your attorney can request alternative service methods from the court, such as service by publication (newspaper notice) or posting at the courthouse."
+         }
+        ]
+       }
+      },
+      {
+       "name": "Serving completed",
+       "completionPercent": 100,
+       "caseUpdateTemplateIds": [
+        "696e26735fc729034c619168",
+        "696e26a05fc729034c61916a",
+        "69f8c09f6a6e9bcaa8f2fe87"
+       ],
+       "clientFacing": null
+      }
+     ]
+    }
+   ],
+   "includesAppearance": false,
+   "resources": [
+    {
+     "resourceKey": "69085432f22f115f4a544a39",
+     "resourceSelector": [
+      "docx_draft"
+     ]
+    },
+    {
+     "resourceKey": "69413ce83c7ede8f2da5cb9b",
+     "resourceSelector": [
+      "docx_draft"
+     ]
+    }
+   ],
+   "source": "67cf23e871ac40000885fc64",
+   "base": "TXAP1-S-03-01-01-0X",
+   "users": [
+    "03-01-01-0X"
+   ]
+  }
+ },
+ "phases": {
+  "TXAP1-03-01-01-0X-P1": {
+   "code": "TXAP1-03-01-01-0X-P1",
+   "title": "Marble Divorce Petition",
+   "price": 2700,
+   "content": {
+    "displayName": "Marble Divorce Petition",
+    "tagline": "Your divorce petition is the foundation of your case. It sets the tone for how custody, assets, and support will be handled. Think of it as the launchpad for your divorce journey. We\u2019ll help you define your goals, gather the necessary documents, draft your petition, and file it with the court to start the legal process. ",
+    "whatIsIncluded": [
+     "Case kickoff call: We begin by diving into your goals, helping you define the terms of your divorce\u2014custody, property division, support\u2014whatever matters most to you.",
+     "Tailored document preparation: We guide you in gathering the right documents, ensuring we have everything needed to craft your Petition accurately.",
+     "Filing your petition: After drafting, we file your petition with the court to officially start the divorce process, ensuring everything is in motion and handled for you.",
+     "Clear next steps: You won\u2019t be left wondering what\u2019s next\u2014expect a clear action plan for the stages ahead."
+    ]
+   },
+   "scopes": [
+    {
+     "scope": "TXAP1-S-03-01-01-0X",
+     "selection": "REQUIRED",
+     "weight": 100
+    }
+   ],
+   "users": [
+    "03-01-01-0X"
+   ],
+   "source": "67cf23e871ac40000885fc64",
+   "name": "Phase 1 \u00b7 Marble Divorce Petition [TX AP1] 03-01-01-0X"
+  }
+ },
+ "roots": [
+  {
+   "code": "TXAP1-03-01-01-0X-ROOT",
+   "name": "Marble Divorce Petition [TX AP1]",
+   "source": "67cf23e871ac40000885fc64",
+   "phases": [
+    {
+     "phase": "TXAP1-03-01-01-0X-P1",
+     "weight": 100
+    }
+   ],
+   "plannedTriggers": {}
+  }
+ ],
+ "sources": [
+  "67cf23e871ac40000885fc64"
+ ]
+}

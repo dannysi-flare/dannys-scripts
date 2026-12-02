@@ -1,0 +1,6319 @@
+{
+ "scopes": {
+  "CAPKG21-S-DIVORCE-PETITION": {
+   "name": "Divorce Petition",
+   "stage": "Petition",
+   "steps": [
+    "Drafting",
+    "Pending client signature",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your petition",
+    "Your attorney drafts the papers that start your case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-TEMPORARY-ORDERS": {
+   "name": "Divorce Temporary Orders",
+   "stage": "Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending RFO signatures",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE": {
+   "name": "Divorce Filing with Waiver of Service",
+   "stage": "Filing with Waiver of Service",
+   "steps": [
+    "Pending opposing party waiver",
+    "Filing waiver"
+   ],
+   "cp": false,
+   "client": [
+    "Filing with a waiver",
+    "Your attorney files your papers and asks the other party to sign a waiver of service."
+   ],
+   "triggers": [
+    "Filing waiver"
+   ],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-FILING-SERVING": {
+   "name": "Divorce Filing & Serving",
+   "stage": "Filing & Serving",
+   "steps": [
+    "Serving",
+    "Service of Petition Complete"
+   ],
+   "cp": false,
+   "client": [
+    "Filing and serving",
+    "Your attorney files your papers and arranges for the other party to be served."
+   ],
+   "triggers": [
+    "Service of Petition Complete"
+   ],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT": {
+   "name": "Divorce Default Judgment",
+   "stage": "Default Judgment",
+   "steps": [
+    "Draft Judgment",
+    "Pending client signature",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Default judgment",
+    "If the other party does not respond in time, your attorney asks the court to finish the case without them."
+   ],
+   "triggers": [
+    "Filing"
+   ],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-STATUS-CONFERENCE-PREP": {
+   "name": "Divorce Status Conference Prep",
+   "stage": "Status Conference Prep",
+   "steps": [
+    "Preparing status conference statement"
+   ],
+   "cp": false,
+   "client": [
+    "Status conference",
+    "Your attorney prepares the status conference statement for the court."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X",
+    "01-01-96-5X",
+    "01-01-96-6X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS": {
+   "name": "Divorce Negotiations & Revisions",
+   "stage": "Negotiations & Revisions",
+   "steps": [
+    "Drafting letter",
+    "Client delivery/revisions"
+   ],
+   "cp": false,
+   "client": [
+    "Negotiating settlement",
+    "Your attorney drafts a settlement letter with your proposed terms and revises it with you. If the other party agrees, your case moves to the final papers."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-3X",
+    "01-01-96-4X",
+    "01-01-96-5X",
+    "01-01-96-6X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-MEDIATION-PREP": {
+   "name": "Divorce Mediation Prep",
+   "stage": "Mediation Prep",
+   "steps": [
+    "Preparing your proposal"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing for mediation",
+    "Your attorney prepares your settlement proposal for mediation."
+   ],
+   "triggers": [
+    "Preparing your proposal"
+   ],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-FINAL-DECREE": {
+   "name": "Divorce Final Decree",
+   "stage": "Final Decree",
+   "steps": [
+    "Draft Judgment",
+    "Pending parties\u2019 signatures",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-SETTLEMENT-CONFERENCE-CO-PILOT": {
+   "name": "Divorce Settlement Conference (co-pilot)",
+   "stage": "Settlement Conference (co-pilot)",
+   "steps": [
+    "Prep",
+    "Court appearance"
+   ],
+   "cp": true,
+   "client": [
+    "Court appearance",
+    "A specialized appearance attorney will step in to represent you in court. They'll get up to speed on your case and prepare you before the date."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X",
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING": {
+   "name": "Divorce Final Decree Drafting",
+   "stage": "Final Decree Drafting",
+   "steps": [
+    "Draft Judgment"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [
+    "Draft Judgment"
+   ],
+   "users": [
+    "01-01-96-3X",
+    "01-01-96-4X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING": {
+   "name": "Divorce Final Decree Signatures & Filing",
+   "stage": "Final Decree Signatures & Filing",
+   "steps": [
+    "Pending parties\u2019 signatures",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-3X",
+    "01-01-96-4X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-RESPONSE": {
+   "name": "Divorce Response",
+   "stage": "Response",
+   "steps": [
+    "Drafting response",
+    "Pending response signatures"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your response",
+    "Your attorney drafts your response to the case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-5X",
+    "01-01-96-6X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS": {
+   "name": "Divorce Answer Temporary Orders",
+   "stage": "Answer Temporary Orders",
+   "steps": [
+    "Drafting response",
+    "Pending response signatures"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ]
+  },
+  "CAPKG21-S-DIVORCE-RESPONSE-FILING": {
+   "name": "Divorce Response Filing",
+   "stage": "Response Filing",
+   "steps": [
+    "Filing documents"
+   ],
+   "cp": false,
+   "client": [
+    "Filing your response",
+    "Your attorney files your response with the court and serves the other party."
+   ],
+   "triggers": [
+    "Filing documents"
+   ],
+   "users": [
+    "01-01-96-5X",
+    "01-01-96-6X",
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-PETITION": {
+   "name": "Divorce Petition",
+   "stage": "Petition",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your petition",
+    "Your attorney drafts the papers that start your case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-TEMPORARY-ORDERS": {
+   "name": "Divorce Temporary Orders",
+   "stage": "Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-4X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE": {
+   "name": "Divorce Filing with Waiver of Service",
+   "stage": "Filing with Waiver of Service",
+   "steps": [
+    "Filing petition",
+    "Pending opposing party waiver",
+    "Filing waiver"
+   ],
+   "cp": false,
+   "client": [
+    "Filing with a waiver",
+    "Your attorney files your papers and asks the other party to sign a waiver of service."
+   ],
+   "triggers": [
+    "Filing waiver"
+   ],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-FILING-SERVING": {
+   "name": "Divorce Filing & Serving",
+   "stage": "Filing & Serving",
+   "steps": [
+    "Filing petition and/or citation request",
+    "Waiting for citation",
+    "Serving opposing party",
+    "Serving completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing and serving",
+    "Your attorney files your papers and arranges for the other party to be served."
+   ],
+   "triggers": [
+    "Serving completed"
+   ],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT": {
+   "name": "Divorce Default Judgment",
+   "stage": "Default Judgment",
+   "steps": [
+    "Drafting decree",
+    "Pending client signature",
+    "60-day hold",
+    "Filing/Finalization (Possible Default Hearing)"
+   ],
+   "cp": false,
+   "client": [
+    "Default judgment",
+    "If the other party does not respond in time, your attorney asks the court to finish the case without them."
+   ],
+   "triggers": [
+    "60-day hold"
+   ],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS": {
+   "name": "Divorce Negotiations & Revisions",
+   "stage": "Negotiations & Revisions",
+   "steps": [
+    "Waiting for client to send agreement",
+    "Drafting letter",
+    "Client delivery/revisions"
+   ],
+   "cp": false,
+   "client": [
+    "Negotiating settlement",
+    "Your attorney drafts a settlement letter with your proposed terms and revises it with you. If the other party agrees, your case moves to the final papers."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-2X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-6X",
+    "03-01-96-7X",
+    "03-01-96-8X",
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-DISCLOSURES": {
+   "name": "Divorce Disclosures",
+   "stage": "Disclosures",
+   "steps": [
+    "Gathering information"
+   ],
+   "cp": false,
+   "client": [
+    "Compiling financial details",
+    "Your attorney will prepare your financial disclosure documents, which provide a comprehensive overview of your financial situation and are required by the court when dividing assets and determining support."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-2X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-6X",
+    "03-01-96-7X",
+    "03-01-96-8X",
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-MEDIATION-PREP": {
+   "name": "Divorce Mediation Prep",
+   "stage": "Mediation Prep",
+   "steps": [
+    "Preparing your proposal"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing for mediation",
+    "Your attorney prepares your settlement proposal for mediation."
+   ],
+   "triggers": [
+    "Preparing your proposal"
+   ],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-2X",
+    "03-01-96-4X",
+    "03-01-96-6X",
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-FINAL-DECREE": {
+   "name": "Divorce Final Decree",
+   "stage": "Final Decree",
+   "steps": [
+    "Drafting decree",
+    "Pending parties\u2019 signatures",
+    "60-day hold",
+    "Filing/finalization"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-2X",
+    "03-01-96-3X",
+    "03-01-96-4X",
+    "03-01-96-5X",
+    "03-01-96-6X",
+    "03-01-96-7X",
+    "03-01-96-8X",
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-MEDIATION-CO-PILOT": {
+   "name": "Divorce Mediation (co-pilot)",
+   "stage": "Mediation (co-pilot)",
+   "steps": [
+    "Prep",
+    "Court appearance"
+   ],
+   "cp": true,
+   "client": [
+    "Court appearance",
+    "A specialized appearance attorney will step in to represent you in court. They'll get up to speed on your case and prepare you before the date."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-2X",
+    "03-01-96-4X",
+    "03-01-96-6X",
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-RESPONSE": {
+   "name": "Divorce Response",
+   "stage": "Response",
+   "steps": [
+    "Drafting documents",
+    "Pending signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your response",
+    "Your attorney drafts your response to the case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-2X",
+    "03-01-96-6X",
+    "03-01-96-7X",
+    "03-01-96-8X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS": {
+   "name": "Divorce Answer Temporary Orders",
+   "stage": "Answer Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-2X",
+    "03-01-96-6X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-RESPONSE-FILING": {
+   "name": "Divorce Response Filing",
+   "stage": "Response Filing",
+   "steps": [
+    "Filing documents",
+    "Service complete"
+   ],
+   "cp": false,
+   "client": [
+    "Filing your response",
+    "Your attorney files your response with the court and serves the other party."
+   ],
+   "triggers": [
+    "Filing documents",
+    "Service complete"
+   ],
+   "users": [
+    "03-01-96-2X",
+    "03-01-96-6X",
+    "03-01-96-7X",
+    "03-01-96-8X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK": {
+   "name": "Divorce Reviewing Existing Work",
+   "stage": "Reviewing Existing Work",
+   "steps": [
+    "Reviewing existing work",
+    "Taking action"
+   ],
+   "cp": false,
+   "client": [
+    "Reviewing your case",
+    "Your attorney reviews the work already done on your case and takes the next action."
+   ],
+   "triggers": [
+    "Taking action"
+   ],
+   "users": [
+    "03-01-96-9X",
+    "03-01-96-10X",
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-PETITION": {
+   "name": "Modification Petition",
+   "stage": "Petition",
+   "steps": [
+    "Drafting petition",
+    "Pending signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your petition",
+    "Your attorney drafts the papers that start your case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-13X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-TEMPORARY-ORDERS": {
+   "name": "Modification Temporary Orders",
+   "stage": "Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-13X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-FILING-WITH-WAIVER-OF-SERVICE": {
+   "name": "Modification Filing with Waiver of Service",
+   "stage": "Filing with Waiver of Service",
+   "steps": [
+    "Filing petition",
+    "Pending opposing party waiver",
+    "Filing waiver"
+   ],
+   "cp": false,
+   "client": [
+    "Filing with a waiver",
+    "Your attorney files your papers and asks the other party to sign a waiver of service."
+   ],
+   "triggers": [
+    "Filing waiver"
+   ],
+   "users": [
+    "03-01-96-13X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-FILING-SERVING": {
+   "name": "Modification Filing & Serving",
+   "stage": "Filing & Serving",
+   "steps": [
+    "Filing petition and/or citation request",
+    "Waiting for citation",
+    "Serving opposing party",
+    "Serving completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing and serving",
+    "Your attorney files your papers and arranges for the other party to be served."
+   ],
+   "triggers": [
+    "Serving completed"
+   ],
+   "users": [
+    "03-01-96-13X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-DEFAULT-JUDGMENT": {
+   "name": "Modification Default Judgment",
+   "stage": "Default Judgment",
+   "steps": [
+    "Drafting order",
+    "Pending client signature",
+    "Filing/Finalization (Possible Default Hearing)"
+   ],
+   "cp": false,
+   "client": [
+    "Default judgment",
+    "If the other party does not respond in time, your attorney asks the court to finish the case without them."
+   ],
+   "triggers": [
+    "Pending client signature"
+   ],
+   "users": [
+    "03-01-96-13X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-DISCLOSURES": {
+   "name": "Modification Disclosures",
+   "stage": "Disclosures",
+   "steps": [
+    "Gathering information"
+   ],
+   "cp": false,
+   "client": [
+    "Compiling financial details",
+    "Your attorney will prepare your financial disclosure documents, which provide a comprehensive overview of your financial situation and are required by the court when dividing assets and determining support."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-13X",
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-NEGOTIATIONS-REVISIONS": {
+   "name": "Modification Negotiations & Revisions",
+   "stage": "Negotiations & Revisions",
+   "steps": [
+    "Settlement negotiations"
+   ],
+   "cp": false,
+   "client": [
+    "Negotiating settlement",
+    "Your attorney drafts a settlement letter with your proposed terms and revises it with you. If the other party agrees, your case moves to the final papers."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-13X",
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-MEDIATION-PREP": {
+   "name": "Modification Mediation Prep",
+   "stage": "Mediation Prep",
+   "steps": [
+    "Preparing your proposal"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing for mediation",
+    "Your attorney prepares your settlement proposal for mediation."
+   ],
+   "triggers": [
+    "Preparing your proposal"
+   ],
+   "users": [
+    "03-01-96-13X",
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-FINAL-ORDER": {
+   "name": "Modification Final Order",
+   "stage": "Final Order",
+   "steps": [
+    "Drafting order",
+    "Pending parties\u2019 signatures",
+    "Filing/finalization"
+   ],
+   "cp": false,
+   "client": [
+    "Final order",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-13X",
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-RESPONSE": {
+   "name": "Modification Response",
+   "stage": "Response",
+   "steps": [
+    "Drafting documents",
+    "Pending signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your response",
+    "Your attorney drafts your response to the case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-ANSWER-TEMPORARY-ORDERS": {
+   "name": "Modification Answer Temporary Orders",
+   "stage": "Answer Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-MODIFICATION-RESPONSE-FILING": {
+   "name": "Modification Response Filing",
+   "stage": "Response Filing",
+   "steps": [
+    "Filing documents",
+    "Service completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing your response",
+    "Your attorney files your response with the court and serves the other party."
+   ],
+   "triggers": [
+    "Filing documents"
+   ],
+   "users": [
+    "03-01-96-14X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-PETITION": {
+   "name": "Parentage Petition",
+   "stage": "Petition",
+   "steps": [
+    "Drafting petition",
+    "Pending signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your petition",
+    "Your attorney drafts the papers that start your case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-15X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-TEMPORARY-ORDERS": {
+   "name": "Parentage Temporary Orders",
+   "stage": "Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-15X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-FILING-WITH-WAIVER-OF-SERVICE": {
+   "name": "Parentage Filing with Waiver of Service",
+   "stage": "Filing with Waiver of Service",
+   "steps": [
+    "Filing petition",
+    "Pending opposing party waiver",
+    "Filing waiver"
+   ],
+   "cp": false,
+   "client": [
+    "Filing with a waiver",
+    "Your attorney files your papers and asks the other party to sign a waiver of service."
+   ],
+   "triggers": [
+    "Filing waiver"
+   ],
+   "users": [
+    "03-01-96-15X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-FILING-SERVING": {
+   "name": "Parentage Filing & Serving",
+   "stage": "Filing & Serving",
+   "steps": [
+    "Filing petition and/or citation request",
+    "Waiting for citation",
+    "Serving opposing party",
+    "Serving completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing and serving",
+    "Your attorney files your papers and arranges for the other party to be served."
+   ],
+   "triggers": [
+    "Serving completed"
+   ],
+   "users": [
+    "03-01-96-15X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-DEFAULT-JUDGMENT": {
+   "name": "Parentage Default Judgment",
+   "stage": "Default Judgment",
+   "steps": [
+    "Drafting order",
+    "Pending client signature",
+    "Filing/Finalization (Possible Default Hearing)"
+   ],
+   "cp": false,
+   "client": [
+    "Default judgment",
+    "If the other party does not respond in time, your attorney asks the court to finish the case without them."
+   ],
+   "triggers": [
+    "Pending client signature"
+   ],
+   "users": [
+    "03-01-96-15X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-DISCLOSURES": {
+   "name": "Parentage Disclosures",
+   "stage": "Disclosures",
+   "steps": [
+    "Gathering information"
+   ],
+   "cp": false,
+   "client": [
+    "Compiling financial details",
+    "Your attorney will prepare your financial disclosure documents, which provide a comprehensive overview of your financial situation and are required by the court when dividing assets and determining support."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-15X",
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-NEGOTIATIONS-REVISIONS": {
+   "name": "Parentage Negotiations & Revisions",
+   "stage": "Negotiations & Revisions",
+   "steps": [
+    "Settlement negotiations"
+   ],
+   "cp": false,
+   "client": [
+    "Negotiating settlement",
+    "Your attorney drafts a settlement letter with your proposed terms and revises it with you. If the other party agrees, your case moves to the final papers."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-15X",
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-MEDIATION-PREP": {
+   "name": "Parentage Mediation Prep",
+   "stage": "Mediation Prep",
+   "steps": [
+    "Preparing your proposal"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing for mediation",
+    "Your attorney prepares your settlement proposal for mediation."
+   ],
+   "triggers": [
+    "Preparing your proposal"
+   ],
+   "users": [
+    "03-01-96-15X",
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-FINAL-ORDER": {
+   "name": "Parentage Final Order",
+   "stage": "Final Order",
+   "steps": [
+    "Drafting order",
+    "Pending parties\u2019 signatures",
+    "Filing/finalization"
+   ],
+   "cp": false,
+   "client": [
+    "Final order",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-15X",
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-RESPONSE": {
+   "name": "Parentage Response",
+   "stage": "Response",
+   "steps": [
+    "Drafting documents",
+    "Pending signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your response",
+    "Your attorney drafts your response to the case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-ANSWER-TEMPORARY-ORDERS": {
+   "name": "Parentage Answer Temporary Orders",
+   "stage": "Answer Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "03-01-96-16X"
+   ]
+  },
+  "TXPKG21-S-PARENTAGE-RESPONSE-FILING": {
+   "name": "Parentage Response Filing",
+   "stage": "Response Filing",
+   "steps": [
+    "Filing documents",
+    "Service completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing your response",
+    "Your attorney files your response with the court and serves the other party."
+   ],
+   "triggers": [
+    "Filing documents"
+   ],
+   "users": [
+    "03-01-96-16X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-PETITION": {
+   "name": "Divorce Petition",
+   "stage": "Petition",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your petition",
+    "Your attorney drafts the papers that start your case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-TEMPORARY-ORDERS": {
+   "name": "Divorce Temporary Orders",
+   "stage": "Temporary Orders",
+   "steps": [
+    "Drafting",
+    "Pending client signature"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE": {
+   "name": "Divorce Filing with Waiver of Service",
+   "stage": "Filing with Waiver of Service",
+   "steps": [
+    "Filing paperwork",
+    "Pending opposing party waiver",
+    "Filing waiver"
+   ],
+   "cp": false,
+   "client": [
+    "Filing with a waiver",
+    "Your attorney files your papers and asks the other party to sign a waiver of service."
+   ],
+   "triggers": [
+    "Filing waiver"
+   ],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-FILING-SERVING": {
+   "name": "Divorce Filing & Serving",
+   "stage": "Filing & Serving",
+   "steps": [
+    "Filing petition and/or summons request",
+    "Waiting for summons",
+    "Serving opposing party",
+    "Serving completed"
+   ],
+   "cp": false,
+   "client": [
+    "Filing and serving",
+    "Your attorney files your papers and arranges for the other party to be served."
+   ],
+   "triggers": [
+    "Serving completed"
+   ],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT": {
+   "name": "Divorce Default Judgment",
+   "stage": "Default Judgment",
+   "steps": [
+    "Drafting final papers",
+    "Pending client signature",
+    "Filing"
+   ],
+   "cp": false,
+   "client": [
+    "Default judgment",
+    "If the other party does not respond in time, your attorney asks the court to finish the case without them."
+   ],
+   "triggers": [
+    "Filing"
+   ],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-DISCLOSURES": {
+   "name": "Divorce Disclosures",
+   "stage": "Disclosures",
+   "steps": [
+    "Gathering information",
+    "Pending signatures",
+    "Serving the OP"
+   ],
+   "cp": false,
+   "client": [
+    "Compiling financial details",
+    "Your attorney will prepare your financial disclosure documents, which provide a comprehensive overview of your financial situation and are required by the court when dividing assets and determining support."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X",
+    "04-01-96-5X",
+    "04-01-96-6X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-CASE-MANAGEMENT-CONFERENCE-PREP": {
+   "name": "Divorce Case Management Conference Prep",
+   "stage": "Case Management Conference Prep",
+   "steps": [
+    "Preparing for CMC"
+   ],
+   "cp": false,
+   "client": [
+    "Case management conference",
+    "Your attorney prepares you and your case for the case management conference."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X",
+    "04-01-96-5X",
+    "04-01-96-6X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS": {
+   "name": "Divorce Negotiations & Revisions",
+   "stage": "Negotiations & Revisions",
+   "steps": [
+    "Drafting letter",
+    "Client delivery/revisions"
+   ],
+   "cp": false,
+   "client": [
+    "Negotiating settlement",
+    "Your attorney drafts a settlement letter with your proposed terms and revises it with you. If the other party agrees, your case moves to the final papers."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-3X",
+    "04-01-96-4X",
+    "04-01-96-5X",
+    "04-01-96-6X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-MEDIATION-PREP": {
+   "name": "Divorce Mediation Prep",
+   "stage": "Mediation Prep",
+   "steps": [
+    "Preparing your proposal"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing for mediation",
+    "Your attorney prepares your settlement proposal for mediation."
+   ],
+   "triggers": [
+    "Preparing your proposal"
+   ],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-FINAL-DECREE": {
+   "name": "Divorce Final Decree",
+   "stage": "Final Decree",
+   "steps": [
+    "Drafting final judgment",
+    "Pending parties' signatures",
+    "Filing/finalization"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-MEDIATION-CO-PILOT": {
+   "name": "Divorce Mediation (co-pilot)",
+   "stage": "Mediation (co-pilot)",
+   "steps": [
+    "Prep",
+    "Court appearance"
+   ],
+   "cp": true,
+   "client": [
+    "Court appearance",
+    "A specialized appearance attorney will step in to represent you in court. They'll get up to speed on your case and prepare you before the date."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X",
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING": {
+   "name": "Divorce Final Decree Drafting",
+   "stage": "Final Decree Drafting",
+   "steps": [
+    "Drafting final judgment"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [
+    "Drafting final judgment"
+   ],
+   "users": [
+    "04-01-96-3X",
+    "04-01-96-4X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING": {
+   "name": "Divorce Final Decree Signatures & Filing",
+   "stage": "Final Decree Signatures & Filing",
+   "steps": [
+    "Pending parties' signatures",
+    "Filing/finalization"
+   ],
+   "cp": false,
+   "client": [
+    "Final decree",
+    "Your attorney drafts the final papers, gets the signatures, and files them to finish your case."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-3X",
+    "04-01-96-4X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-RESPONSE": {
+   "name": "Divorce Response",
+   "stage": "Response",
+   "steps": [
+    "Drafting answer and counterpetition",
+    "Pending answer and counter-petition signatures"
+   ],
+   "cp": false,
+   "client": [
+    "Preparing your response",
+    "Your attorney drafts your response to the case and gets your signature."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-5X",
+    "04-01-96-6X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS": {
+   "name": "Divorce Answer Temporary Orders",
+   "stage": "Answer Temporary Orders",
+   "steps": [
+    "Drafting answer and counterpetition",
+    "Pending answer and counter-petition signatures"
+   ],
+   "cp": false,
+   "client": [
+    "Temporary orders",
+    "If needed, your attorney drafts a request for temporary orders, such as parenting time and support, while your case is open."
+   ],
+   "triggers": [],
+   "users": [
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ]
+  },
+  "FLPKG21-S-DIVORCE-RESPONSE-FILING": {
+   "name": "Divorce Response Filing",
+   "stage": "Response Filing",
+   "steps": [
+    "Filing and serving"
+   ],
+   "cp": false,
+   "client": [
+    "Filing your response",
+    "Your attorney files your response with the court and serves the other party."
+   ],
+   "triggers": [
+    "Filing and serving"
+   ],
+   "users": [
+    "04-01-96-5X",
+    "04-01-96-6X",
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ]
+  }
+ },
+ "phases": {
+  "CAPKG21-1X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [CA pkg 2.1] 1X/2X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     45
+    ],
+    [
+     "CAPKG21-S-DIVORCE-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     33
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     11
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     11
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Divorce papers served",
+     "Your financial disclosure prepared & shared",
+     "Status conference prep, if required",
+     "Temporary orders request drafted, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Your financial disclosure prepared & shared",
+      "explanation": "California requires both spouses to share their income, assets, and debts. Your attorney prepares yours."
+     },
+     {
+      "text": "Status conference prep, if required",
+      "explanation": "Some courts hold a check-in on your divorce's progress. Your attorney gets you ready for it."
+     },
+     {
+      "text": "Temporary orders request drafted, if needed",
+      "explanation": "Your attorney drafts formal requests while your divorce is underway, like who stays in the home."
+     }
+    ]
+   }
+  },
+  "CAPKG21-1X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [CA pkg 2.1] 1X/2X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-2X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     11
+    ],
+    [
+     "CAPKG21-S-DIVORCE-STATUS-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     22
+    ],
+    [
+     "CAPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     34
+    ],
+    [
+     "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     33
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Terms drafted & negotiated",
+     "Status conference attended, if needed",
+     "Temporary orders hearing, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Status conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Temporary orders hearing, if needed",
+      "explanation": "If the court holds a hearing on your request, your attorney represents you."
+     }
+    ]
+   }
+  },
+  "CAPKG21-1X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 1X/5X",
+   "title": "Finalizing",
+   "price": 2900,
+   "n": 3,
+   "users": [
+    "01-01-96-1X",
+    "01-01-96-5X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "CAPKG21-S-DIVORCE-SETTLEMENT-CONFERENCE-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement conference prep & support",
+     "Settlement conference representation",
+     "Settlement agreement drafted",
+     "Parenting plan drafted",
+     "Child support calculated",
+     "Final divorce judgment prepared & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement conference prep & support",
+      "explanation": "A settlement conference is a meeting to work out what's left, often with a neutral attorney or judge. Your attorney prepares you for it."
+     },
+     {
+      "text": "Settlement conference representation",
+      "explanation": "Your attorney attends the settlement conference with you and negotiates for you."
+     },
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Parenting plan drafted",
+      "explanation": "Your attorney writes up custody and visitation terms, like where your children live and when."
+     },
+     {
+      "text": "Child support calculated",
+      "explanation": "Your attorney runs California's guideline formula and adds the figures to your paperwork."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "CAPKG21-2X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 2X/6X",
+   "title": "Finalizing",
+   "price": 2900,
+   "n": 3,
+   "users": [
+    "01-01-96-2X",
+    "01-01-96-6X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "CAPKG21-S-DIVORCE-SETTLEMENT-CONFERENCE-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement conference prep & support",
+     "Settlement conference representation",
+     "Settlement agreement drafted",
+     "Final divorce judgment prepared & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement conference prep & support",
+      "explanation": "A settlement conference is a meeting to work out what's left, often with a neutral attorney or judge. Your attorney prepares you for it."
+     },
+     {
+      "text": "Settlement conference representation",
+      "explanation": "Your attorney attends the settlement conference with you and negotiates for you."
+     },
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "CAPKG21-3X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [CA pkg 2.1] 3X/4X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     75
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     13
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     12
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Divorce papers served",
+     "Your financial disclosure prepared & shared",
+     "Status conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Your financial disclosure prepared & shared",
+      "explanation": "California requires both spouses to share their income, assets, and debts. Your attorney prepares yours."
+     },
+     {
+      "text": "Status conference prep, if required",
+      "explanation": "Some courts hold a check-in on your divorce's progress. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "CAPKG21-3X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [CA pkg 2.1] 3X/4X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "01-01-96-3X",
+    "01-01-96-4X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     10
+    ],
+    [
+     "CAPKG21-S-DIVORCE-STATUS-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     30
+    ],
+    [
+     "CAPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+     "REQUIRED",
+     null,
+     10
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Your spouse's financial disclosure reviewed",
+     "Status conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Your spouse's financial disclosure reviewed",
+      "explanation": "Your attorney reviews what your spouse shared about income, assets, and debts, so you negotiate with the full picture."
+     },
+     {
+      "text": "Status conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "CAPKG21-3X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 3X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "01-01-96-3X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Parenting plan drafted",
+     "Child support calculated",
+     "Final divorce judgment prepared & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Parenting plan drafted",
+      "explanation": "Your attorney writes up custody and visitation terms, like where your children live and when."
+     },
+     {
+      "text": "Child support calculated",
+      "explanation": "Your attorney runs California's guideline formula and adds the figures to your paperwork."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "CAPKG21-4X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 4X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "01-01-96-4X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Final divorce judgment prepared & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "CAPKG21-5X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [CA pkg 2.1] 5X/6X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "CAPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     33
+    ],
+    [
+     "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     11
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Your financial disclosure prepared & shared",
+     "Status conference prep, if required",
+     "Temporary orders request drafted, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Your financial disclosure prepared & shared",
+      "explanation": "California requires both spouses to share their income, assets, and debts. Your attorney prepares yours."
+     },
+     {
+      "text": "Status conference prep, if required",
+      "explanation": "Some courts hold a check-in on your divorce's progress. Your attorney gets you ready for it."
+     },
+     {
+      "text": "Temporary orders request drafted, if needed",
+      "explanation": "Your attorney drafts formal requests while your divorce is underway, like who stays in the home."
+     }
+    ]
+   }
+  },
+  "CAPKG21-5X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [CA pkg 2.1] 5X/6X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "01-01-96-5X",
+    "01-01-96-6X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-STATUS-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     22
+    ],
+    [
+     "CAPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     45
+    ],
+    [
+     "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     33
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Terms drafted & negotiated",
+     "Status conference attended, if needed",
+     "Temporary orders hearing, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Status conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Temporary orders hearing, if needed",
+      "explanation": "If the court holds a hearing on your request, your attorney represents you."
+     }
+    ]
+   }
+  },
+  "CAPKG21-7X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [CA pkg 2.1] 7X/8X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     75
+    ],
+    [
+     "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Your financial disclosure prepared & shared",
+     "Status conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Your financial disclosure prepared & shared",
+      "explanation": "California requires both spouses to share their income, assets, and debts. Your attorney prepares yours."
+     },
+     {
+      "text": "Status conference prep, if required",
+      "explanation": "Some courts hold a check-in on your divorce's progress. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "CAPKG21-7X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [CA pkg 2.1] 7X/8X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "01-01-96-7X",
+    "01-01-96-8X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-STATUS-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     32
+    ],
+    [
+     "CAPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     54
+    ],
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+     "REQUIRED",
+     null,
+     14
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Your spouse's financial disclosure reviewed",
+     "Status conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Your spouse's financial disclosure reviewed",
+      "explanation": "Your attorney reviews what your spouse shared about income, assets, and debts, so you negotiate with the full picture."
+     },
+     {
+      "text": "Status conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "CAPKG21-7X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 7X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "01-01-96-7X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Parenting plan drafted",
+     "Child support calculated",
+     "Final divorce judgment prepared & filed"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Parenting plan drafted",
+      "explanation": "Your attorney writes up custody and visitation terms, like where your children live and when."
+     },
+     {
+      "text": "Child support calculated",
+      "explanation": "Your attorney runs California's guideline formula and adds the figures to your paperwork."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     }
+    ]
+   }
+  },
+  "CAPKG21-8X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [CA pkg 2.1] 8X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "01-01-96-8X"
+   ],
+   "entries": [
+    [
+     "CAPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Final divorce judgment prepared & filed"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment prepared & filed",
+      "explanation": "Your attorney prepares the paperwork for the judge to finalize your divorce. We file it with the court."
+     }
+    ]
+   }
+  },
+  "TXPKG21-1X-P1": {
+   "name": "Divorce phase 1 \u00b7 Petition [TX pkg 2.1] 1X",
+   "title": "Petition",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-1X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "TXPKG21-S-DIVORCE-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     13
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     12
+    ]
+   ],
+   "content": {
+    "tagline": "Start your divorce",
+    "displayName": "Petition",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Divorce papers prepared & filed",
+     "Divorce papers served",
+     "Temporary orders: drafted, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Divorce papers prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. The papers are then filed with the court."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Temporary orders: drafted, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     }
+    ]
+   }
+  },
+  "TXPKG21-1X-P2": {
+   "name": "Divorce phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 1X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-1X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     11
+    ],
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     45
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     22
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Settlement strategy built",
+     "Terms drafted & negotiated",
+     "Default request filed, if your spouse doesn't respond",
+     "Final divorce order drafted, based on what's agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Default request filed, if your spouse doesn't respond",
+      "explanation": "If your spouse doesn't respond by the court's deadline, your attorney asks the court to move your divorce forward without them (a default). The judge decides whether to grant it."
+     },
+     {
+      "text": "Final divorce order drafted, based on what's agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-1X-P3": {
+   "name": "Divorce phase 3 \u00b7 Mediation & final decree [TX pkg 2.1] 1X/4X",
+   "title": "Mediation & final decree",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-1X",
+    "03-01-96-4X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your divorce",
+    "displayName": "Mediation & final decree",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final agreement drafted & filed",
+     "Final court hearing, if required. Your divorce is finalized.",
+     "Default judgment hearing representation, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Final agreement drafted & filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required. Your divorce is finalized.",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     },
+     {
+      "text": "Default judgment hearing representation, if required",
+      "explanation": "Some courts hold a hearing before granting a default. If yours does, your attorney prepares you, attends with you, and presents what you're asking the judge to approve."
+     }
+    ]
+   }
+  },
+  "TXPKG21-2X-P1": {
+   "name": "Divorce phase 1 \u00b7 Response [TX pkg 2.1] 2X",
+   "title": "Response",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-2X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "TXPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Start your response",
+    "displayName": "Response",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Response prepared & filed",
+     "Temporary orders response, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Response prepared & filed"
+     },
+     {
+      "text": "Temporary orders response, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     }
+    ]
+   }
+  },
+  "TXPKG21-2X-P2": {
+   "name": "Divorce phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 2X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-2X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     22
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Settlement strategy built",
+     "Terms drafted & negotiated",
+     "Final divorce order drafted, based on what's agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Final divorce order drafted, based on what's agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-2X-P3": {
+   "name": "Divorce phase 3 \u00b7 Mediation & final decree [TX pkg 2.1] 2X/6X",
+   "title": "Mediation & final decree",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-2X",
+    "03-01-96-6X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your divorce",
+    "displayName": "Mediation & final decree",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final agreement drafted & filed",
+     "Final court hearing, if required. Your divorce is finalized."
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Final agreement drafted & filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required. Your divorce is finalized.",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     }
+    ]
+   }
+  },
+  "TXPKG21-3X-P1": {
+   "name": "Divorce phase 1 \u00b7 Petition [TX pkg 2.1] 3X/5X",
+   "title": "Petition",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-3X",
+    "03-01-96-5X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     78
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     11
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     11
+    ]
+   ],
+   "content": {
+    "tagline": "Start your divorce",
+    "displayName": "Petition",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Divorce papers prepared & filed",
+     "Divorce papers served"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Divorce papers prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. The papers are then filed with the court."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     }
+    ]
+   }
+  },
+  "TXPKG21-3X-P2": {
+   "name": "Divorce phase 2 \u00b7 Disclosure, settlement & final decree [TX pkg 2.1] 3X/5X",
+   "title": "Disclosure, settlement & final decree",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-3X",
+    "03-01-96-5X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     18
+    ],
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     37
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     18
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     27
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Disclosure, settlement & final decree",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Terms drafted & negotiated",
+     "Final agreement drafted & filed",
+     "Final court hearing, if required. Your divorce is finalized.",
+     "Default judgment hearing representation, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Final agreement drafted & filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required. Your divorce is finalized.",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     },
+     {
+      "text": "Default judgment hearing representation, if required",
+      "explanation": "Some courts hold a hearing before granting a default. If yours does, your attorney prepares you, attends with you, and presents what you're asking the judge to approve."
+     }
+    ]
+   }
+  },
+  "TXPKG21-4X-P1": {
+   "name": "Divorce phase 1 \u00b7 Petition [TX pkg 2.1] 4X",
+   "title": "Petition",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-4X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-DIVORCE-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     25
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Start your divorce",
+    "displayName": "Petition",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Divorce papers prepared & filed",
+     "Divorce papers served",
+     "Temporary orders: drafted, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Divorce papers prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. The papers are then filed with the court."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Temporary orders: drafted, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     }
+    ]
+   }
+  },
+  "TXPKG21-4X-P2": {
+   "name": "Divorce phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 4X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-4X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     20
+    ],
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     40
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     20
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     20
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Settlement strategy built",
+     "Terms drafted & negotiated",
+     "Default request filed, if your spouse doesn't respond",
+     "Final divorce order drafted, based on what's agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Default request filed, if your spouse doesn't respond",
+      "explanation": "If your spouse doesn't respond by the court's deadline, your attorney asks the court to move your divorce forward without them (a default). The judge decides whether to grant it."
+     },
+     {
+      "text": "Final divorce order drafted, based on what's agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-6X-P1": {
+   "name": "Divorce phase 1 \u00b7 Response [TX pkg 2.1] 6X",
+   "title": "Response",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-6X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     34
+    ],
+    [
+     "TXPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     34
+    ],
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     32
+    ]
+   ],
+   "content": {
+    "tagline": "Start your response",
+    "displayName": "Response",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Response prepared & filed",
+     "Temporary orders response, if needed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Response prepared & filed"
+     },
+     {
+      "text": "Temporary orders response, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     }
+    ]
+   }
+  },
+  "TXPKG21-6X-P2": {
+   "name": "Divorce phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 6X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-6X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     49
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     24
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     27
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Settlement strategy built",
+     "Terms drafted & negotiated",
+     "Final divorce order drafted, based on what's agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Final divorce order drafted, based on what's agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-7X-P1": {
+   "name": "Divorce phase 1 \u00b7 Response [TX pkg 2.1] 7X/8X",
+   "title": "Response",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-7X",
+    "03-01-96-8X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     78
+    ],
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     22
+    ]
+   ],
+   "content": {
+    "tagline": "Start your response",
+    "displayName": "Response",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Response prepared & filed"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Response prepared & filed"
+     }
+    ]
+   }
+  },
+  "TXPKG21-7X-P2": {
+   "name": "Divorce phase 2 \u00b7 Disclosure, settlement, & final decree [TX pkg 2.1] 7X/8X",
+   "title": "Disclosure, settlement, & final decree",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-7X",
+    "03-01-96-8X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     46
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     18
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     36
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Disclosure, settlement, & final decree",
+    "whatIsIncluded": [
+     "Financial information requested from your spouse",
+     "Terms drafted & negotiated",
+     "Final agreement drafted & filed",
+     "Final court hearing, if required. Your divorce is finalized."
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Final agreement drafted & filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required. Your divorce is finalized.",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     }
+    ]
+   }
+  },
+  "TXPKG21-9X-P1": {
+   "name": "Divorce phase 1 \u00b7 Continuing [TX pkg 2.1] 9X/10X",
+   "title": "Continuing",
+   "price": 2900,
+   "n": 1,
+   "users": [
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+     "REQUIRED",
+     null,
+     67
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "OPTIONAL",
+     null,
+     17
+    ],
+    [
+     "TXPKG21-S-DIVORCE-FILING-SERVING",
+     "OPTIONAL",
+     null,
+     16
+    ]
+   ],
+   "content": {
+    "tagline": "Continue your divorce",
+    "displayName": "Continuing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Case review: everything filed so far, read and assessed by your attorney",
+     "Amended filing: your original filing corrected, if it needs it",
+     "Delivering documents to your spouse: arranged, if this has not been completed",
+     "Temporary orders: drafted, if needed",
+     "Financial information requested from your spouse"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Case review: everything filed so far, read and assessed by your attorney",
+      "explanation": "Your attorney reads everything filed so far, by you or your spouse, so you know what's done and what's next."
+     },
+     {
+      "text": "Amended filing: your original filing corrected, if it needs it",
+      "explanation": "If your original filing has errors or gaps, your attorney corrects and refiles it."
+     },
+     {
+      "text": "Delivering documents to your spouse: arranged, if this has not been completed",
+      "explanation": "If your spouse hasn't formally received the divorce papers, your attorney arranges it. This can take a few attempts. The process server's fee is separate."
+     },
+     {
+      "text": "Temporary orders: drafted, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     },
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     }
+    ]
+   }
+  },
+  "TXPKG21-9X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [TX pkg 2.1] 9X/10X",
+   "title": "Terms",
+   "price": 2000,
+   "n": 2,
+   "users": [
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     17
+    ],
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     41
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     17
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Settlement strategy built",
+     "Terms drafted and negotiated",
+     "Default request filed, if your spouse does not respond",
+     "Decree drafting, based on what is agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted and negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Default request filed, if your spouse does not respond",
+      "explanation": "If your spouse doesn't respond by the court's deadline, your attorney asks the court to move your divorce forward without them (a default). The judge decides whether to grant it."
+     },
+     {
+      "text": "Decree drafting, based on what is agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-9X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [TX pkg 2.1] 9X/10X",
+   "title": "Finalizing",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-9X",
+    "03-01-96-10X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final agreement drafted and filed",
+     "Final court hearing, if required: your divorce is finalized",
+     "Default judgment hearing representation, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Final agreement drafted and filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required: your divorce is finalized",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     },
+     {
+      "text": "Default judgment hearing representation, if required",
+      "explanation": "Some courts hold a hearing before granting a default. If yours does, your attorney prepares you, attends with you, and presents what you're asking the judge to approve."
+     }
+    ]
+   }
+  },
+  "TXPKG21-11X-P1": {
+   "name": "Divorce phase 1 \u00b7 Continuing [TX pkg 2.1] 11X/12X",
+   "title": "Continuing",
+   "price": 2900,
+   "n": 1,
+   "users": [
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+     "REQUIRED",
+     null,
+     83
+    ],
+    [
+     "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+     "OPTIONAL",
+     null,
+     17
+    ]
+   ],
+   "content": {
+    "tagline": "Continue your divorce",
+    "displayName": "Continuing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Case review: everything filed so far, read and assessed by your attorney",
+     "Amended filing: your original filing corrected, if it needs it",
+     "Delivering documents to your spouse: arranged, if this has not been completed",
+     "Temporary orders: drafted, if needed",
+     "Financial information requested from your spouse"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Case review: everything filed so far, read and assessed by your attorney",
+      "explanation": "Your attorney reads everything filed so far, by you or your spouse, so you know what's done and what's next."
+     },
+     {
+      "text": "Amended filing: your original filing corrected, if it needs it",
+      "explanation": "If your original filing has errors or gaps, your attorney corrects and refiles it."
+     },
+     {
+      "text": "Delivering documents to your spouse: arranged, if this has not been completed",
+      "explanation": "If your spouse hasn't formally received the divorce papers, your attorney arranges it. This can take a few attempts. The process server's fee is separate."
+     },
+     {
+      "text": "Temporary orders: drafted, if needed",
+      "explanation": "Temporary orders set rules while your divorce is in progress, like parenting time and support. Your attorney drafts them if needed. A hearing, if required, is an additional service priced before work begins."
+     },
+     {
+      "text": "Financial information requested from your spouse",
+      "explanation": "Your attorney asks your spouse for details on income, debts, accounts, and property, so you can agree on terms with a clear picture."
+     }
+    ]
+   }
+  },
+  "TXPKG21-11X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [TX pkg 2.1] 11X/12X",
+   "title": "Terms",
+   "price": 2000,
+   "n": 2,
+   "users": [
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "TXPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     20
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     30
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Settlement strategy built",
+     "Terms drafted and negotiated",
+     "Decree drafting, based on what is agreed so far"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement strategy built",
+      "explanation": "Your attorney maps out your priorities and where there's room to agree, backed by patterns from 130,000+ completed legal services through Marble Legal Engine\u2122 technology."
+     },
+     {
+      "text": "Terms drafted and negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     },
+     {
+      "text": "Decree drafting, based on what is agreed so far",
+      "explanation": "Your attorney drafts the final divorce order (the decree) from what's agreed so far. Anything still open goes to mediation."
+     }
+    ]
+   }
+  },
+  "TXPKG21-11X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [TX pkg 2.1] 11X/12X",
+   "title": "Finalizing",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-11X",
+    "03-01-96-12X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "TXPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final agreement drafted and filed",
+     "Final court hearing, if required: your divorce is finalized"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Final agreement drafted and filed",
+      "explanation": "Your attorney writes up your final agreement and files it for the judge's approval."
+     },
+     {
+      "text": "Final court hearing, if required: your divorce is finalized",
+      "explanation": "If your court requires a final hearing, your attorney prepares you and attends with you. Once the judge signs, your divorce is final."
+     }
+    ]
+   }
+  },
+  "TXPKG21-13X-P1": {
+   "name": "Modification phase 1 \u00b7 Petition [TX pkg 2.1] 13X",
+   "title": "Petition",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-13X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-PETITION",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     11
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     11
+    ]
+   ],
+   "content": {
+    "tagline": "Start your modification",
+    "displayName": "Petition",
+    "whatIsIncluded": [
+     "First call with your attorney",
+     "Current court order reviewed",
+     "Filing or response, prepared & filed",
+     "Papers served on the other parent",
+     "Temporary orders drafted, if necessary"
+    ],
+    "inclusions": [
+     {
+      "text": "First call with your attorney",
+      "explanation": "Your attorney learns your goals and maps out a plan for changing your order."
+     },
+     {
+      "text": "Current court order reviewed",
+      "explanation": "Your attorney reviews your current order, so your request builds on what the court already decided."
+     },
+     {
+      "text": "Filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that ask the court to change your order, or your response. The papers are then filed with the court that issued your order."
+     },
+     {
+      "text": "Papers served on the other parent",
+      "explanation": "We arrange for the other parent to get a copy. The court needs this before your case can move forward."
+     },
+     {
+      "text": "Temporary orders drafted, if necessary",
+      "explanation": "Your attorney drafts formal requests for while your case is underway, like a temporary parenting schedule or child support."
+     }
+    ]
+   }
+  },
+  "TXPKG21-13X-P2": {
+   "name": "Modification phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 13X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-13X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     13
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-DISCLOSURES",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     37
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Set your new terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information exchanged with the other parent",
+     "Terms negotiated",
+     "Default request filed, if the other parent doesn't respond"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information exchanged with the other parent",
+      "explanation": "Your attorney prepares your financial information and asks the other parent for theirs, so you negotiate with the full picture."
+     },
+     {
+      "text": "Terms negotiated",
+      "explanation": "Your attorney discusses the changes you want, like parenting time or child support, and negotiates them with the other parent."
+     },
+     {
+      "text": "Default request filed, if the other parent doesn't respond",
+      "explanation": "If the other parent doesn't respond in time, your attorney can ask the court to move forward without them."
+     }
+    ]
+   }
+  },
+  "TXPKG21-13X-P3": {
+   "name": "Modification phase 3 \u00b7 Mediation & final order [TX pkg 2.1] 13X",
+   "title": "Mediation & final order",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-13X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-FINAL-ORDER",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your order",
+    "displayName": "Mediation & final order",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final order drafted & filed",
+     "Final court hearing, if required",
+     "Default judgment hearing representation, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, so you know your priorities and what to expect."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you and negotiates for you. The mediator's fee is paid separately."
+     },
+     {
+      "text": "Final order drafted & filed",
+      "explanation": "Your attorney writes up what you and the other parent agreed on, like the parenting schedule and child support. We file it with the court."
+     },
+     {
+      "text": "Final court hearing, if required",
+      "explanation": "If the court requires a hearing, your attorney attends with you. Your order is final once the judge signs."
+     },
+     {
+      "text": "Default judgment hearing representation, if required",
+      "explanation": "If the other parent never responds, your attorney represents you at the hearing to finalize your order."
+     }
+    ]
+   }
+  },
+  "TXPKG21-14X-P1": {
+   "name": "Modification phase 1 \u00b7 Response [TX pkg 2.1] 14X",
+   "title": "Response",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-14X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-RESPONSE",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     22
+    ]
+   ],
+   "content": {
+    "tagline": "Start your response",
+    "displayName": "Response",
+    "whatIsIncluded": [
+     "First call with your attorney",
+     "Current court order reviewed",
+     "Response prepared & filed",
+     "Temporary orders drafted, if necessary"
+    ],
+    "inclusions": [
+     {
+      "text": "First call with your attorney",
+      "explanation": "Your attorney learns your goals and maps out a plan for changing your order."
+     },
+     {
+      "text": "Current court order reviewed",
+      "explanation": "Your attorney reviews your current order, so your request builds on what the court already decided."
+     },
+     {
+      "text": "Response prepared & filed",
+      "explanation": "Your attorney prepares your response to the other parent's papers. It's then filed with the court."
+     },
+     {
+      "text": "Temporary orders drafted, if necessary",
+      "explanation": "Your attorney drafts formal requests for while your case is underway, like a temporary parenting schedule or child support."
+     }
+    ]
+   }
+  },
+  "TXPKG21-14X-P2": {
+   "name": "Modification phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 14X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-14X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-DISCLOSURES",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "TXPKG21-S-MODIFICATION-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Set your new terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information exchanged with the other parent",
+     "Terms negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information exchanged with the other parent",
+      "explanation": "Your attorney prepares your financial information and asks the other parent for theirs, so you negotiate with the full picture."
+     },
+     {
+      "text": "Terms negotiated",
+      "explanation": "Your attorney discusses the changes you want, like parenting time or child support, and negotiates them with the other parent."
+     }
+    ]
+   }
+  },
+  "TXPKG21-14X-P3": {
+   "name": "Modification phase 3 \u00b7 Mediation & final order [TX pkg 2.1] 14X",
+   "title": "Mediation & final order",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-14X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-MODIFICATION-FINAL-ORDER",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your order",
+    "displayName": "Mediation & final order",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final order drafted & filed",
+     "Final court hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, so you know your priorities and what to expect."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you and negotiates for you. The mediator's fee is paid separately."
+     },
+     {
+      "text": "Final order drafted & filed",
+      "explanation": "Your attorney writes up what you and the other parent agreed on, like the parenting schedule and child support. We file it with the court."
+     },
+     {
+      "text": "Final court hearing, if required",
+      "explanation": "If the court requires a hearing, your attorney attends with you. Your order is final once the judge signs."
+     }
+    ]
+   }
+  },
+  "TXPKG21-15X-P1": {
+   "name": "Parentage phase 1 \u00b7 Petition [TX pkg 2.1] 15X",
+   "title": "Petition",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-15X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-PETITION",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     11
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     11
+    ]
+   ],
+   "content": {
+    "tagline": "Start your case",
+    "displayName": "Petition",
+    "whatIsIncluded": [
+     "First call with your attorney",
+     "Filing or response, prepared & filed",
+     "Papers served on the other parent",
+     "Temporary orders drafted, if necessary"
+    ],
+    "inclusions": [
+     {
+      "text": "First call with your attorney",
+      "explanation": "Your attorney learns your goals and maps out a plan for your case."
+     },
+     {
+      "text": "Filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that ask the court to set custody and child support. Once you share acknowledgement of Paternity, papers are then filed with the court."
+     },
+     {
+      "text": "Papers served on the other parent",
+      "explanation": "We arrange for the other parent to get a copy. The court needs this before your case can move forward."
+     },
+     {
+      "text": "Temporary orders drafted, if necessary",
+      "explanation": "Your attorney drafts formal requests for while your case is underway, like a temporary parenting schedule or child support."
+     }
+    ]
+   }
+  },
+  "TXPKG21-15X-P2": {
+   "name": "Parentage phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 15X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-15X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     13
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     37
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information exchanged with the other parent",
+     "Terms negotiated",
+     "Default request filed, if the other parent doesn't respond"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information exchanged with the other parent",
+      "explanation": "Your attorney prepares your financial information and asks the other parent for theirs, so you negotiate with the full picture."
+     },
+     {
+      "text": "Terms negotiated",
+      "explanation": "Your attorney discusses the changes you want, like parenting time or child support, and negotiates them with the other parent."
+     },
+     {
+      "text": "Default request filed, if the other parent doesn't respond",
+      "explanation": "If the other parent doesn't respond in time, your attorney can ask the court to move forward without them."
+     }
+    ]
+   }
+  },
+  "TXPKG21-15X-P3": {
+   "name": "Parentage phase 3 \u00b7 Mediation & final order [TX pkg 2.1] 15X",
+   "title": "Mediation & final order",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-15X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-FINAL-ORDER",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your order",
+    "displayName": "Mediation & final order",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final order drafted & filed",
+     "Final court hearing, if required",
+     "Default judgment hearing representation, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, so you know your priorities and what to expect."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you and negotiates for you. The mediator's fee is paid separately."
+     },
+     {
+      "text": "Final order drafted & filed",
+      "explanation": "Your attorney writes up what you and the other parent agreed on, including the parenting schedule, child support, and health coverage. We file it with the court."
+     },
+     {
+      "text": "Final court hearing, if required",
+      "explanation": "If the court requires a hearing, your attorney attends with you. Your order is final once the judge signs."
+     },
+     {
+      "text": "Default judgment hearing representation, if required",
+      "explanation": "If the other parent never responds, your attorney represents you at the hearing to finalize your order."
+     }
+    ]
+   }
+  },
+  "TXPKG21-16X-P1": {
+   "name": "Parentage phase 1 \u00b7 Response [TX pkg 2.1] 16X",
+   "title": "Response",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "03-01-96-16X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-RESPONSE",
+     "REQUIRED",
+     null,
+     56
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     22
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     22
+    ]
+   ],
+   "content": {
+    "tagline": "Start your response",
+    "displayName": "Response",
+    "whatIsIncluded": [
+     "First call with your attorney",
+     "Response prepared & filed",
+     "Temporary orders drafted, if necessary"
+    ],
+    "inclusions": [
+     {
+      "text": "First call with your attorney",
+      "explanation": "Your attorney learns your goals and maps out a plan for your case."
+     },
+     {
+      "text": "Response prepared & filed",
+      "explanation": "Your attorney prepares your response to the other parent's papers. It's then filed with the court."
+     },
+     {
+      "text": "Temporary orders drafted, if necessary",
+      "explanation": "Your attorney drafts formal requests for while your case is underway, like a temporary parenting schedule or child support."
+     }
+    ]
+   }
+  },
+  "TXPKG21-16X-P2": {
+   "name": "Parentage phase 2 \u00b7 Drafting & negotiating terms [TX pkg 2.1] 16X",
+   "title": "Drafting & negotiating terms",
+   "price": 3000,
+   "n": 2,
+   "users": [
+    "03-01-96-16X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "TXPKG21-S-PARENTAGE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     25
+    ]
+   ],
+   "content": {
+    "tagline": "Set your terms",
+    "displayName": "Drafting & negotiating terms",
+    "whatIsIncluded": [
+     "Financial information exchanged with the other parent",
+     "Terms negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial information exchanged with the other parent",
+      "explanation": "Your attorney prepares your financial information and asks the other parent for theirs, so you negotiate with the full picture."
+     },
+     {
+      "text": "Terms negotiated",
+      "explanation": "Your attorney discusses the changes you want, like parenting time or child support, and negotiates them with the other parent."
+     }
+    ]
+   }
+  },
+  "TXPKG21-16X-P3": {
+   "name": "Parentage phase 3 \u00b7 Mediation & final order [TX pkg 2.1] 16X",
+   "title": "Mediation & final order",
+   "price": 1500,
+   "n": 3,
+   "users": [
+    "03-01-96-16X"
+   ],
+   "entries": [
+    [
+     "TXPKG21-S-PARENTAGE-FINAL-ORDER",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your order",
+    "displayName": "Mediation & final order",
+    "whatIsIncluded": [
+     "Mediation prep and support",
+     "Mediation attorney representation",
+     "Final order drafted & filed",
+     "Final court hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep and support",
+      "explanation": "Your attorney prepares you for mediation, so you know your priorities and what to expect."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you and negotiates for you. The mediator's fee is paid separately."
+     },
+     {
+      "text": "Final order drafted & filed",
+      "explanation": "Your attorney writes up what you and the other parent agreed on, including the parenting schedule, child support, and health coverage. We file it with the court."
+     },
+     {
+      "text": "Final court hearing, if required",
+      "explanation": "If the court requires a hearing, your attorney attends with you. Your order is final once the judge signs."
+     }
+    ]
+   }
+  },
+  "FLPKG21-1X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [FL pkg 2.1] 1X/2X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "FLPKG21-S-DIVORCE-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     25
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     13
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     12
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Financial affidavit prepared & filed",
+     "Divorce papers served",
+     "Case management conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Financial affidavit prepared & filed",
+      "explanation": "Florida requires a sworn summary of your income, assets, and debts. Your attorney prepares it with you."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Case management conference prep, if required",
+      "explanation": "Some courts hold a check-in to set your divorce's schedule. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "FLPKG21-1X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [FL pkg 2.1] 1X/2X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-2X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     10
+    ],
+    [
+     "FLPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     20
+    ],
+    [
+     "FLPKG21-S-DIVORCE-CASE-MANAGEMENT-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     10
+    ],
+    [
+     "FLPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     30
+    ],
+    [
+     "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     30
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Financial documents exchanged with your spouse",
+     "Temporary support or custody request, if needed",
+     "Case management conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial documents exchanged with your spouse",
+      "explanation": "Florida requires both spouses to share documents like tax returns and bank statements. Your attorney handles the exchange."
+     },
+     {
+      "text": "Temporary support or custody request, if needed",
+      "explanation": "If you need support or a parenting schedule while your divorce is underway, your attorney asks the court for it."
+     },
+     {
+      "text": "Case management conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "FLPKG21-1X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 1X/5X",
+   "title": "Finalizing",
+   "price": 2900,
+   "n": 3,
+   "users": [
+    "04-01-96-1X",
+    "04-01-96-5X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "FLPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Mediation prep & support",
+     "Mediation attorney representation",
+     "Settlement agreement, parenting plan & child support drafted",
+     "Final divorce judgment drafted & filed",
+     "Final hearing attended",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep & support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Settlement agreement, parenting plan & child support drafted",
+      "explanation": "Your attorney puts what you agreed in writing, including custody, a parenting schedule, and child support figures."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     },
+     {
+      "text": "Final hearing attended",
+      "explanation": "Your attorney attends the short hearing where the judge reviews and signs your final judgment."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "FLPKG21-2X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 2X/6X",
+   "title": "Finalizing",
+   "price": 2900,
+   "n": 3,
+   "users": [
+    "04-01-96-2X",
+    "04-01-96-6X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE",
+     "REQUIRED",
+     null,
+     100
+    ],
+    [
+     "FLPKG21-S-DIVORCE-MEDIATION-CO-PILOT",
+     "OPTIONAL",
+     null,
+     0
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Mediation prep & support",
+     "Mediation attorney representation",
+     "Settlement agreement drafted",
+     "Final divorce judgment drafted & filed",
+     "Final hearing attended",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Mediation prep & support",
+      "explanation": "Your attorney prepares you for mediation, where a neutral mediator helps settle what's still open. The mediator's fee is separate."
+     },
+     {
+      "text": "Mediation attorney representation",
+      "explanation": "Your attorney attends mediation with you, speaks for you, and advises on any offer before you agree."
+     },
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     },
+     {
+      "text": "Final hearing attended",
+      "explanation": "Your attorney attends the short hearing where the judge reviews and signs your final judgment."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "FLPKG21-3X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [FL pkg 2.1] 3X/4X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-PETITION",
+     "REQUIRED",
+     null,
+     67
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+     "ALTERNATIVE",
+     "service",
+     17
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FILING-SERVING",
+     "ALTERNATIVE",
+     "service",
+     16
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Financial affidavit prepared & filed",
+     "Divorce papers served",
+     "Case management conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Financial affidavit prepared & filed",
+      "explanation": "Florida requires a sworn summary of your income, assets, and debts. Your attorney prepares it with you."
+     },
+     {
+      "text": "Divorce papers served",
+      "explanation": "We arrange for your spouse to get a copy. The court needs this before your divorce can move forward."
+     },
+     {
+      "text": "Case management conference prep, if required",
+      "explanation": "Some courts hold a check-in to set your divorce's schedule. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "FLPKG21-3X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [FL pkg 2.1] 3X/4X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "04-01-96-3X",
+    "04-01-96-4X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+     "OPTIONAL",
+     null,
+     17
+    ],
+    [
+     "FLPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     25
+    ],
+    [
+     "FLPKG21-S-DIVORCE-CASE-MANAGEMENT-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     8
+    ],
+    [
+     "FLPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     42
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+     "REQUIRED",
+     null,
+     8
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Financial documents exchanged with your spouse",
+     "Temporary support or custody request, if needed",
+     "Case management conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial documents exchanged with your spouse",
+      "explanation": "Florida requires both spouses to share documents like tax returns and bank statements. Your attorney handles the exchange."
+     },
+     {
+      "text": "Temporary support or custody request, if needed",
+      "explanation": "If you need support or a parenting schedule while your divorce is underway, your attorney asks the court for it."
+     },
+     {
+      "text": "Case management conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "FLPKG21-3X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 3X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "04-01-96-3X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement, parenting plan & child support drafted",
+     "Final divorce judgment drafted & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement, parenting plan & child support drafted",
+      "explanation": "Your attorney puts what you agreed in writing, including custody, a parenting schedule, and child support figures."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "FLPKG21-4X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 4X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "04-01-96-4X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Final divorce judgment drafted & filed",
+     "Default judgment hearing, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     },
+     {
+      "text": "Default judgment hearing, if required",
+      "explanation": "If your spouse never responds, your attorney represents you at the hearing to finalize your divorce."
+     }
+    ]
+   }
+  },
+  "FLPKG21-5X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [FL pkg 2.1] 5X/6X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     63
+    ],
+    [
+     "FLPKG21-S-DIVORCE-ANSWER-TEMPORARY-ORDERS",
+     "OPTIONAL",
+     null,
+     25
+    ],
+    [
+     "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     12
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Financial affidavit prepared & filed",
+     "Case management conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Financial affidavit prepared & filed",
+      "explanation": "Florida requires a sworn summary of your income, assets, and debts. Your attorney prepares it with you."
+     },
+     {
+      "text": "Case management conference prep, if required",
+      "explanation": "Some courts hold a check-in to set your divorce's schedule. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "FLPKG21-5X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [FL pkg 2.1] 5X/6X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "04-01-96-5X",
+    "04-01-96-6X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     20
+    ],
+    [
+     "FLPKG21-S-DIVORCE-CASE-MANAGEMENT-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     10
+    ],
+    [
+     "FLPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     50
+    ],
+    [
+     "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+     "REQUIRED",
+     null,
+     20
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Financial documents exchanged with your spouse",
+     "Temporary support or custody request, if needed",
+     "Case management conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial documents exchanged with your spouse",
+      "explanation": "Florida requires both spouses to share documents like tax returns and bank statements. Your attorney handles the exchange."
+     },
+     {
+      "text": "Temporary support or custody request, if needed",
+      "explanation": "If you need support or a parenting schedule while your divorce is underway, your attorney asks the court for it."
+     },
+     {
+      "text": "Case management conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "FLPKG21-7X-P1": {
+   "name": "Divorce phase 1 \u00b7 Filing [FL pkg 2.1] 7X/8X",
+   "title": "Filing",
+   "price": 3900,
+   "n": 1,
+   "users": [
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-RESPONSE",
+     "REQUIRED",
+     null,
+     86
+    ],
+    [
+     "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+     "REQUIRED",
+     null,
+     14
+    ]
+   ],
+   "content": {
+    "tagline": "Start your Divorce",
+    "displayName": "Filing",
+    "whatIsIncluded": [
+     "Your first call with your attorney",
+     "Your filing or response, prepared & filed",
+     "Financial affidavit prepared & filed",
+     "Case management conference prep, if required"
+    ],
+    "inclusions": [
+     {
+      "text": "Your first call with your attorney",
+      "explanation": "Your attorney reviews where things stand, answers your questions, and explains what's next."
+     },
+     {
+      "text": "Your filing or response, prepared & filed",
+      "explanation": "Your attorney prepares the papers that start your divorce, or your response. We file them with the court."
+     },
+     {
+      "text": "Financial affidavit prepared & filed",
+      "explanation": "Florida requires a sworn summary of your income, assets, and debts. Your attorney prepares it with you."
+     },
+     {
+      "text": "Case management conference prep, if required",
+      "explanation": "Some courts hold a check-in to set your divorce's schedule. Your attorney gets you ready for it."
+     }
+    ]
+   }
+  },
+  "FLPKG21-7X-P2": {
+   "name": "Divorce phase 2 \u00b7 Terms [FL pkg 2.1] 7X/8X",
+   "title": "Terms",
+   "price": 3600,
+   "n": 2,
+   "users": [
+    "04-01-96-7X",
+    "04-01-96-8X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-DISCLOSURES",
+     "REQUIRED",
+     null,
+     34
+    ],
+    [
+     "FLPKG21-S-DIVORCE-CASE-MANAGEMENT-CONFERENCE-PREP",
+     "REQUIRED",
+     null,
+     17
+    ],
+    [
+     "FLPKG21-S-DIVORCE-NEGOTIATIONS-REVISIONS",
+     "REQUIRED",
+     null,
+     43
+    ],
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+     "REQUIRED",
+     null,
+     6
+    ]
+   ],
+   "content": {
+    "tagline": "Set your Terms",
+    "displayName": "Terms",
+    "whatIsIncluded": [
+     "Financial documents exchanged with your spouse",
+     "Temporary support or custody request, if needed",
+     "Case management conference attended, if needed",
+     "Terms drafted & negotiated"
+    ],
+    "inclusions": [
+     {
+      "text": "Financial documents exchanged with your spouse",
+      "explanation": "Florida requires both spouses to share documents like tax returns and bank statements. Your attorney handles the exchange."
+     },
+     {
+      "text": "Temporary support or custody request, if needed",
+      "explanation": "If you need support or a parenting schedule while your divorce is underway, your attorney asks the court for it."
+     },
+     {
+      "text": "Case management conference attended, if needed",
+      "explanation": "If the court sets a check-in, your attorney attends for you."
+     },
+     {
+      "text": "Terms drafted & negotiated",
+      "explanation": "Your attorney writes up your terms, including property, debt, support, and a parenting plan, then negotiates them. Nothing is agreed without your approval."
+     }
+    ]
+   }
+  },
+  "FLPKG21-7X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 7X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "04-01-96-7X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement, parenting plan & child support drafted",
+     "Final divorce judgment drafted & filed"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement, parenting plan & child support drafted",
+      "explanation": "Your attorney puts what you agreed in writing, including custody, a parenting schedule, and child support figures."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     }
+    ]
+   }
+  },
+  "FLPKG21-8X-P3": {
+   "name": "Divorce phase 3 \u00b7 Finalizing [FL pkg 2.1] 8X",
+   "title": "Finalizing",
+   "price": 1400,
+   "n": 3,
+   "users": [
+    "04-01-96-8X"
+   ],
+   "entries": [
+    [
+     "FLPKG21-S-DIVORCE-FINAL-DECREE-SIGNATURES-FILING",
+     "REQUIRED",
+     null,
+     100
+    ]
+   ],
+   "content": {
+    "tagline": "Finalize your Divorce",
+    "displayName": "Finalizing",
+    "whatIsIncluded": [
+     "Settlement agreement drafted",
+     "Final divorce judgment drafted & filed"
+    ],
+    "inclusions": [
+     {
+      "text": "Settlement agreement drafted",
+      "explanation": "Your attorney turns what you and your spouse agreed into a written agreement for you both to sign."
+     },
+     {
+      "text": "Final divorce judgment drafted & filed",
+      "explanation": "Your attorney drafts the order that finalizes your divorce. We file it with the court."
+     }
+    ]
+   }
+  }
+ },
+ "roots": [
+  {
+   "code": "CAPKG21-1X-ROOT",
+   "old": "01-01-96-1X",
+   "oldId": "6ac414afde20a6fc2ef3e949",
+   "name": "Marble Divorce Package with Settlement Conference (with children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "CAPKG21-1X-P1",
+    "CAPKG21-1X-P2",
+    "CAPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Service of Petition Complete",
+      "nsc": 30,
+      "workflowMilestoneId": "filing-serving-service-of-petition-complete-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 32,
+   "price": 10400
+  },
+  {
+   "code": "CAPKG21-2X-ROOT",
+   "old": "01-01-96-2X",
+   "oldId": "6ac414c5d76703bc1c400a57",
+   "name": "Marble Divorce Package with Settlement Conference (without children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "CAPKG21-1X-P1",
+    "CAPKG21-1X-P2",
+    "CAPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Service of Petition Complete",
+      "nsc": 30,
+      "workflowMilestoneId": "filing-serving-service-of-petition-complete-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 29,
+   "price": 10400
+  },
+  {
+   "code": "CAPKG21-3X-ROOT",
+   "old": "01-01-96-3X",
+   "oldId": "6ac414ec3dd0b2c790d45f1f",
+   "name": "Marble Divorce Package without Settlement Conference (with children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "CAPKG21-3X-P1",
+    "CAPKG21-3X-P2",
+    "CAPKG21-3X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Service of Petition Complete",
+      "nsc": 30,
+      "workflowMilestoneId": "filing-serving-service-of-petition-complete-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Draft Judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-draft-judgment-done"
+     }
+    ]
+   },
+   "resources": 29,
+   "price": 8900
+  },
+  {
+   "code": "CAPKG21-4X-ROOT",
+   "old": "01-01-96-4X",
+   "oldId": "6ac414fb3dd0b2c790d45f59",
+   "name": "Marble Divorce Package without Settlement Conference (without children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "CAPKG21-3X-P1",
+    "CAPKG21-3X-P2",
+    "CAPKG21-4X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Service of Petition Complete",
+      "nsc": 30,
+      "workflowMilestoneId": "filing-serving-service-of-petition-complete-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Draft Judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-draft-judgment-done"
+     }
+    ]
+   },
+   "resources": 26,
+   "price": 8900
+  },
+  {
+   "code": "CAPKG21-5X-ROOT",
+   "old": "01-01-96-5X",
+   "oldId": "6ac4150ad76703bc1c400b91",
+   "name": "Marble Response Divorce Package with Settlement Conference (with children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "CAPKG21-5X-P1",
+    "CAPKG21-5X-P2",
+    "CAPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 28,
+   "price": 10400
+  },
+  {
+   "code": "CAPKG21-6X-ROOT",
+   "old": "01-01-96-6X",
+   "oldId": "6ac4151b3dd0b2c790d4602f",
+   "name": "Marble Response Divorce Package with Settlement Conference (without children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "CAPKG21-5X-P1",
+    "CAPKG21-5X-P2",
+    "CAPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 27,
+   "price": 10400
+  },
+  {
+   "code": "CAPKG21-7X-ROOT",
+   "old": "01-01-96-7X",
+   "oldId": "6ac415293dd0b2c790d46068",
+   "name": "Marble Response Divorce Package without Settlement Conference (with children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "CAPKG21-7X-P1",
+    "CAPKG21-7X-P2",
+    "CAPKG21-7X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Draft Judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-draft-judgment-done"
+     }
+    ]
+   },
+   "resources": 25,
+   "price": 8900
+  },
+  {
+   "code": "CAPKG21-8X-ROOT",
+   "old": "01-01-96-8X",
+   "oldId": "6acfb9fb9623710fce42139f",
+   "name": "Marble Response Divorce Package without Settlement Conference (without children) [CA pkg 2.1]",
+   "st": "CA",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "CAPKG21-7X-P1",
+    "CAPKG21-7X-P2",
+    "CAPKG21-8X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "CAPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "CAPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Draft Judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-draft-judgment-done"
+     }
+    ]
+   },
+   "resources": 24,
+   "price": 8900
+  },
+  {
+   "code": "TXPKG21-1X-ROOT",
+   "old": "03-01-96-1X",
+   "oldId": "6a8f5e16b04247bf52297d75",
+   "name": "Marble Divorce Package with Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-1X-P1",
+    "TXPKG21-1X-P2",
+    "TXPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "60-day hold",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-60-day-hold-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 10,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-2X-ROOT",
+   "old": "03-01-96-2X",
+   "oldId": "6a8f5e7fb04247bf52297f01",
+   "name": "Marble Answer Divorce Package with Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-2X-P1",
+    "TXPKG21-2X-P2",
+    "TXPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 8,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-3X-ROOT",
+   "old": "03-01-96-3X",
+   "oldId": "6aa2749db857879b602e3d52",
+   "name": "Marble Divorce Package without Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    57,
+    43
+   ],
+   "phases": [
+    "TXPKG21-3X-P1",
+    "TXPKG21-3X-P2"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ]
+   },
+   "resources": 9,
+   "price": 6900
+  },
+  {
+   "code": "TXPKG21-4X-ROOT",
+   "old": "03-01-96-4X",
+   "oldId": "6aa2737aace41f8eb754addc",
+   "name": "Marble Divorce Package with Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-4X-P1",
+    "TXPKG21-4X-P2",
+    "TXPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "60-day hold",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-60-day-hold-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 10,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-5X-ROOT",
+   "old": "03-01-96-5X",
+   "oldId": "6aa274c1c7cc6d45e07f8f9c",
+   "name": "Marble Divorce Package without Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    57,
+    43
+   ],
+   "phases": [
+    "TXPKG21-3X-P1",
+    "TXPKG21-3X-P2"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ]
+   },
+   "resources": 9,
+   "price": 6900
+  },
+  {
+   "code": "TXPKG21-6X-ROOT",
+   "old": "03-01-96-6X",
+   "oldId": "6aa274fc4afefe02944070c9",
+   "name": "Marble Answer Divorce Package with Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-6X-P1",
+    "TXPKG21-6X-P2",
+    "TXPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 8,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-7X-ROOT",
+   "old": "03-01-96-7X",
+   "oldId": "6aa2751ac7cc6d45e07f8fa4",
+   "name": "Marble Answer Divorce Package without Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    57,
+    43
+   ],
+   "phases": [
+    "TXPKG21-7X-P1",
+    "TXPKG21-7X-P2"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Service complete",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-service-complete-done"
+     }
+    ]
+   },
+   "resources": 7,
+   "price": 6900
+  },
+  {
+   "code": "TXPKG21-8X-ROOT",
+   "old": "03-01-96-8X",
+   "oldId": "6aa2753bc7cc6d45e07f8fa9",
+   "name": "Marble Answer Divorce Package without Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    57,
+    43
+   ],
+   "phases": [
+    "TXPKG21-7X-P1",
+    "TXPKG21-7X-P2"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Service complete",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-service-complete-done"
+     }
+    ]
+   },
+   "resources": 7,
+   "price": 6900
+  },
+  {
+   "code": "TXPKG21-9X-ROOT",
+   "old": "03-01-96-9X",
+   "oldId": "6adfc903f68b080da6e2ac81",
+   "name": "Marble Continue Divorce Package with Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    45,
+    31,
+    24
+   ],
+   "phases": [
+    "TXPKG21-9X-P1",
+    "TXPKG21-9X-P2",
+    "TXPKG21-9X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+      "stage": "Reviewing Existing Work",
+      "step": "Taking action",
+      "nsc": 1,
+      "workflowMilestoneId": "reviewing-existing-work-taking-action-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "60-day hold",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-60-day-hold-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 10,
+   "price": 6400
+  },
+  {
+   "code": "TXPKG21-10X-ROOT",
+   "old": "03-01-96-10X",
+   "oldId": "6adfcf7df68b080da6e2cf8f",
+   "name": "Marble Continue Divorce Package with Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    45,
+    31,
+    24
+   ],
+   "phases": [
+    "TXPKG21-9X-P1",
+    "TXPKG21-9X-P2",
+    "TXPKG21-9X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+      "stage": "Reviewing Existing Work",
+      "step": "Taking action",
+      "nsc": 1,
+      "workflowMilestoneId": "reviewing-existing-work-taking-action-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "60-day hold",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-60-day-hold-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 10,
+   "price": 6400
+  },
+  {
+   "code": "TXPKG21-11X-ROOT",
+   "old": "03-01-96-11X",
+   "oldId": "6adfc923f68b080da6e2ace4",
+   "name": "Marble Answer Continue Divorce Package with Mediation (with children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    45,
+    31,
+    24
+   ],
+   "phases": [
+    "TXPKG21-11X-P1",
+    "TXPKG21-11X-P2",
+    "TXPKG21-11X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+      "stage": "Reviewing Existing Work",
+      "step": "Taking action",
+      "nsc": 1,
+      "workflowMilestoneId": "reviewing-existing-work-taking-action-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 8,
+   "price": 6400
+  },
+  {
+   "code": "TXPKG21-12X-ROOT",
+   "old": "03-01-96-12X",
+   "oldId": "6adfd0179ee61135a1eed5e7",
+   "name": "Marble Answer Continue Divorce Package with Mediation (without children) [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Divorce",
+   "weights": [
+    45,
+    31,
+    24
+   ],
+   "phases": [
+    "TXPKG21-11X-P1",
+    "TXPKG21-11X-P2",
+    "TXPKG21-11X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-DIVORCE-REVIEWING-EXISTING-WORK",
+      "stage": "Reviewing Existing Work",
+      "step": "Taking action",
+      "nsc": 1,
+      "workflowMilestoneId": "reviewing-existing-work-taking-action-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 8,
+   "price": 6400
+  },
+  {
+   "code": "TXPKG21-13X-ROOT",
+   "old": "03-01-96-13X",
+   "oldId": "6af39da5da503eb4eb2d50db",
+   "name": "Marble Modification Package with Mediation [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Modification",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-13X-P1",
+    "TXPKG21-13X-P2",
+    "TXPKG21-13X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-MODIFICATION-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-MODIFICATION-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-MODIFICATION-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Pending client signature",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-pending-client-signature-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-MODIFICATION-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 3,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-14X-ROOT",
+   "old": "03-01-96-14X",
+   "oldId": "6af39dbe7e7d7e3449367f3f",
+   "name": "Marble Answer Modification Package with Mediation [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Modification",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-14X-P1",
+    "TXPKG21-14X-P2",
+    "TXPKG21-14X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-MODIFICATION-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-MODIFICATION-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 6,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-15X-ROOT",
+   "old": "03-01-96-15X",
+   "oldId": "6af39e25dda584796953eebe",
+   "name": "Marble Parentage Package with Mediation [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Parentage",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-15X-P1",
+    "TXPKG21-15X-P2",
+    "TXPKG21-15X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-PARENTAGE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-PARENTAGE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-PARENTAGE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Pending client signature",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-pending-client-signature-done"
+     },
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-PARENTAGE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 4,
+   "price": 8400
+  },
+  {
+   "code": "TXPKG21-16X-ROOT",
+   "old": "03-01-96-16X",
+   "oldId": "6af39e0cda503eb4eb2d53b5",
+   "name": "Marble Answer Parentage Package with Mediation [TX pkg 2.1]",
+   "st": "TX",
+   "fam": "Parentage",
+   "weights": [
+    46,
+    36,
+    18
+   ],
+   "phases": [
+    "TXPKG21-16X-P1",
+    "TXPKG21-16X-P2",
+    "TXPKG21-16X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "TXPKG21-S-PARENTAGE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing documents",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-documents-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "TXPKG21-S-PARENTAGE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 5,
+   "price": 8400
+  },
+  {
+   "code": "FLPKG21-1X-ROOT",
+   "old": "04-01-96-1X",
+   "oldId": "6ac41641de20a6fc2ef3f0fe",
+   "name": "Marble Divorce Package with Mediation (with children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "FLPKG21-1X-P1",
+    "FLPKG21-1X-P2",
+    "FLPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 35,
+   "price": 10400
+  },
+  {
+   "code": "FLPKG21-2X-ROOT",
+   "old": "04-01-96-2X",
+   "oldId": "6ac41652d76703bc1c4013c0",
+   "name": "Marble Divorce Package with Mediation (without children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "FLPKG21-1X-P1",
+    "FLPKG21-1X-P2",
+    "FLPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 33,
+   "price": 10400
+  },
+  {
+   "code": "FLPKG21-3X-ROOT",
+   "old": "04-01-96-3X",
+   "oldId": "6ac41661de20a6fc2ef3f14a",
+   "name": "Marble Divorce Package without Mediation (with children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "FLPKG21-3X-P1",
+    "FLPKG21-3X-P2",
+    "FLPKG21-3X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Drafting final judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-drafting-final-judgment-done"
+     }
+    ]
+   },
+   "resources": 35,
+   "price": 8900
+  },
+  {
+   "code": "FLPKG21-4X-ROOT",
+   "old": "04-01-96-4X",
+   "oldId": "6ac41672de20a6fc2ef3f1a2",
+   "name": "Marble Divorce Package without Mediation (without children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "FLPKG21-3X-P1",
+    "FLPKG21-3X-P2",
+    "FLPKG21-4X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-WITH-WAIVER-OF-SERVICE",
+      "stage": "Filing with Waiver of Service",
+      "step": "Filing waiver",
+      "nsc": 1,
+      "workflowMilestoneId": "filing-with-waiver-of-service-filing-waiver-done"
+     },
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-FILING-SERVING",
+      "stage": "Filing & Serving",
+      "step": "Serving completed",
+      "nsc": 20,
+      "workflowMilestoneId": "filing-serving-serving-completed-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-DEFAULT-JUDGMENT",
+      "stage": "Default Judgment",
+      "step": "Filing",
+      "nsc": 1,
+      "workflowMilestoneId": "default-judgment-filing-done"
+     },
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Drafting final judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-drafting-final-judgment-done"
+     }
+    ]
+   },
+   "resources": 33,
+   "price": 8900
+  },
+  {
+   "code": "FLPKG21-5X-ROOT",
+   "old": "04-01-96-5X",
+   "oldId": "6ac4167fd76703bc1c4014b6",
+   "name": "Marble Answer Divorce Package with Mediation (with children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "FLPKG21-5X-P1",
+    "FLPKG21-5X-P2",
+    "FLPKG21-1X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing and serving",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-and-serving-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 32,
+   "price": 10400
+  },
+  {
+   "code": "FLPKG21-6X-ROOT",
+   "old": "04-01-96-6X",
+   "oldId": "6ac41697e402320de38110fb",
+   "name": "Marble Answer Divorce Package with Mediation (without children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    38,
+    35,
+    27
+   ],
+   "phases": [
+    "FLPKG21-5X-P1",
+    "FLPKG21-5X-P2",
+    "FLPKG21-2X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing and serving",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-and-serving-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-MEDIATION-PREP",
+      "stage": "Mediation Prep",
+      "step": "Preparing your proposal",
+      "nsc": 1,
+      "workflowMilestoneId": "mediation-prep-preparing-your-proposal-done"
+     }
+    ]
+   },
+   "resources": 31,
+   "price": 10400
+  },
+  {
+   "code": "FLPKG21-7X-ROOT",
+   "old": "04-01-96-7X",
+   "oldId": "6ac416a43dd0b2c790d4685b",
+   "name": "Marble Answer Divorce Package without Mediation (with children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "FLPKG21-7X-P1",
+    "FLPKG21-7X-P2",
+    "FLPKG21-7X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing and serving",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-and-serving-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Drafting final judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-drafting-final-judgment-done"
+     }
+    ]
+   },
+   "resources": 32,
+   "price": 8900
+  },
+  {
+   "code": "FLPKG21-8X-ROOT",
+   "old": "04-01-96-8X",
+   "oldId": "6ac416b2de20a6fc2ef3f340",
+   "name": "Marble Answer Divorce Package without Mediation (without children) [FL pkg 2.1]",
+   "st": "FL",
+   "fam": "Divorce",
+   "weights": [
+    44,
+    40,
+    16
+   ],
+   "phases": [
+    "FLPKG21-7X-P1",
+    "FLPKG21-7X-P2",
+    "FLPKG21-8X-P3"
+   ],
+   "triggers": {
+    "2": [
+     {
+      "phase": 1,
+      "scope": "FLPKG21-S-DIVORCE-RESPONSE-FILING",
+      "stage": "Response Filing",
+      "step": "Filing and serving",
+      "nsc": 1,
+      "workflowMilestoneId": "response-filing-filing-and-serving-done"
+     }
+    ],
+    "3": [
+     {
+      "phase": 2,
+      "scope": "FLPKG21-S-DIVORCE-FINAL-DECREE-DRAFTING",
+      "stage": "Final Decree Drafting",
+      "step": "Drafting final judgment",
+      "nsc": 1,
+      "workflowMilestoneId": "final-decree-drafting-drafting-final-judgment-done"
+     }
+    ]
+   },
+   "resources": 31,
+   "price": 8900
+  }
+ ]
+}

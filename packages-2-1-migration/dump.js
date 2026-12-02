@@ -1,0 +1,9 @@
+const ids = ["6ac414afde20a6fc2ef3e949","6ac414c5d76703bc1c400a57","6ac414ec3dd0b2c790d45f1f","6ac414fb3dd0b2c790d45f59","6ac4150ad76703bc1c400b91","6ac4151b3dd0b2c790d4602f","6ac415293dd0b2c790d46068","6acfb9fb9623710fce42139f","6a8f5e16b04247bf52297d75","6a8f5e7fb04247bf52297f01","6aa2749db857879b602e3d52","6aa2737aace41f8eb754addc","6aa274c1c7cc6d45e07f8f9c","6aa274fc4afefe02944070c9","6aa2751ac7cc6d45e07f8fa4","6aa2753bc7cc6d45e07f8fa9","6adfc903f68b080da6e2ac81","6adfcf7df68b080da6e2cf8f","6adfc923f68b080da6e2ace4","6adfd0179ee61135a1eed5e7","6af39da5da503eb4eb2d50db","6af39dbe7e7d7e3449367f3f","6af39e25dda584796953eebe","6af39e0cda503eb4eb2d53b5","6ac41641de20a6fc2ef3f0fe","6ac41652d76703bc1c4013c0","6ac41661de20a6fc2ef3f14a","6ac41672de20a6fc2ef3f1a2","6ac4167fd76703bc1c4014b6","6ac41697e402320de38110fb","6ac416a43dd0b2c790d4685b","6ac416b2de20a6fc2ef3f340"];
+const c = db.getSiblingDB("catalog");
+const out = ids.map(id => c.servicescatalog.find({serviceTypeId: ObjectId(id)}).sort({versionId:-1}).limit(1).toArray()[0]);
+const mids = new Set(); const iks = new Set();
+out.forEach(p => { (p.serviceMilestonesList||[]).forEach(m => mids.add(String(m.serviceMilestoneId))); (p.installments||[]).forEach(i => { if (i.installmentKey) iks.add(String(i.installmentKey)); (i.triggers||[]).forEach(t=>mids.add(String(t.serviceMilestoneId))); }); });
+const ms = c.servicemilestones.find({_id: {$in: [...mids].map(x=>ObjectId(x))}}).toArray();
+const inst = [...iks].map(id => c.servicescatalog.find({serviceTypeId: ObjectId(id)}).sort({versionId:-1}).limit(1).toArray()[0]).filter(Boolean);
+const addons = [...new Set(out.flatMap(p => (p.installments||[]).map(i => i.addonServiceType).filter(Boolean).map(String)))].map(id => c.servicescatalog.find({serviceTypeId: ObjectId(id)}).sort({versionId:-1}).limit(1).toArray()[0]);
+print(EJSON.stringify({packages: out, milestones: ms, addons: addons}, {relaxed: true}));

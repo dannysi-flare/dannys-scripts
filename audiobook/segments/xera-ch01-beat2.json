@@ -1,0 +1,17 @@
+[
+  {"v": "narrator", "t": "The cellar under the chandler's shop smelled of old wax and river damp. Kael chalked the circle on the flagstones by the light of seven tallow candles.", "p": 330},
+  {"v": "narrator", "t": "His hands shook at first. They steadied once the chalk was moving.", "p": 300},
+  {"v": "narrator", "t": "This, at least, he was good at.", "cfg": 0.35, "p": 600},
+  {"v": "narrator", "t": "The book lay open on a crate beside him.", "p": 550},
+  {"v": "system", "t": "Item: Rite of the Burning Courts. Calls a demon of Lust's Burning Courts into a mortal circle. Binds it by contract, one glyph per clause. Obedience glyphs first. Dominion glyphs second, to hold the demon's mind. Full rite: the complete binding.", "p": 600},
+  {"v": "narrator", "t": "Beside the dominion glyphs, someone had written a warning in red ink.", "p": 330},
+  {"v": "narrator", "t": "A summoner who cannot hold the demon's mind will lose his own.", "ex": 0.65, "cfg": 0.35, "p": 650},
+  {"v": "narrator", "t": "Kael was level six. He sat back on his heels and looked at the warning for a long time.", "p": 600},
+  {"v": "narrator", "t": "He wanted a demon.", "p": 280},
+  {"v": "narrator", "t": "He did not want to die for one.", "cfg": 0.35, "p": 650},
+  {"v": "narrator", "t": "He left the dominion glyphs out. Where they should have gone, the inner ring had a gap like a missing tooth.", "p": 600},
+  {"v": "narrator", "t": "He kept the obedience clause.", "p": 280},
+  {"v": "narrator", "t": "He kept every word of it.", "cfg": 0.35, "p": 650},
+  {"v": "narrator", "t": "He cut his palm across the old burn scar and let three drops fall into the chalk. He read the calling aloud.", "p": 800},
+  {"v": "narrator", "t": "The candles leaned.", "ex": 0.65, "cfg": 0.3, "p": 1500}
+]

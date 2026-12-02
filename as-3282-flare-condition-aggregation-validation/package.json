@@ -1,0 +1,13 @@
+{
+  "name": "as-3282-flare-condition-aggregation-validation",
+  "private": true,
+  "type": "module",
+  "description": "Read-only validation of vinny PR #6897 (AS-3282) aggregateFormSchemas behavior against production data",
+  "scripts": {
+    "validate": "node validate_aggregate_form_schemas.mjs"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0",
+    "mergician": "2.0.2"
+  }
+}
